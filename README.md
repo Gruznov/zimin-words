@@ -41,4 +41,4 @@ Linked materials carry their own licences. For the $f(4,2)$ package, programs an
 
 ## Use of AI systems
 
-The mathematics, programs, formal proof and manuscript for $f(4,2)$ were developed with intensive use of large language models. Their roles are described in Section 8.5 of the paper.
+This research project makes extensive use of large language models in mathematical research, programming, formalization and manuscript preparation. Details of their roles are documented in the corresponding papers and accompanying materials.
