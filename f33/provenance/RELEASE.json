@@ -1,0 +1,595 @@
+{
+  "schema_version": 2,
+  "result": "f(3,3) = 151",
+  "release": "f33-v1.0",
+  "version": "1.0",
+  "date_released": "2026-12-09",
+  "repository": "Gruznov/zimin-words",
+  "subdirectory": "f33",
+  "accepted_repository": "Gruznov/math-atlas",
+  "accepted_commit": "f433dffa512131b46acbcda50fb9489fdac2c117",
+  "accepted_path": "projects/zimin-f33/",
+  "accepted_lean_tree": "6fbb00484aa81c4d864113228ee202e087665552",
+  "accepted_data_tree": "348c2087ad5d0ceaaa2b73f300cd0f885cda2760",
+  "predecessor": {
+    "candidate": "RC1",
+    "archive": "f33-lean-rc1.tar",
+    "archive_sha256": "6915826c62df5e051b18d69499d5c293fa89279e236ec780aa353870db4fe221",
+    "repository": "Gruznov/math-atlas",
+    "reader_commit": "e93244e462ab212e64002c2cba68675596fc9211",
+    "reader_path": "projects/zimin-f33/release/rc1/reader/",
+    "independent_acceptance_commit": "57f09cea3c7fdf3c4190e4889a49febe96bbf92c",
+    "independent_acceptance_path": "projects/zimin-f33/release/rc1/gate/GATE_RESULT.md"
+  },
+  "manifest_scope": "Every archive file is listed except this manifest, which is covered by the detached archive SHA-256. For origin accepted, source paths are relative to accepted_path at accepted_commit. For origin rc1, source paths are relative to predecessor.reader_path at predecessor.reader_commit. For origin release, source paths are relative to subdirectory in this public release; rc1_source and rc1_sha256 identify the preceding reader material. All tar members are ordinary mode-0644 files rooted at f33/. Lean sources, data, executable scripts, dependency pins and proof-export reference hashes are byte-identical to the independently accepted RC1.",
+  "entries": [
+    {
+      "path": "CITATION.cff",
+      "origin": "release",
+      "source": "CITATION.cff",
+      "sha256": "1a3ce5279bf2c444292235b5c913711adbbcf5c9cb90e0326cfbb5e3891df6c9",
+      "change": "Owner-approved public-release text; publication date added to CITATION.cff.",
+      "rc1_source": "CITATION.cff",
+      "rc1_sha256": "8d40c40ef976530b1a946e6c23fd70fc8ea7c714c5cb8d88afcb6df9e00877df"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "origin": "rc1",
+      "source": "LICENSES/Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "rc1_change": "Verbatim published licence text. Source URL and applicability are in LICENSING.md."
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "origin": "rc1",
+      "source": "LICENSES/CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "rc1_change": "Verbatim published licence text. Source URL and applicability are in LICENSING.md."
+    },
+    {
+      "path": "LICENSING.md",
+      "origin": "release",
+      "source": "LICENSING.md",
+      "sha256": "736db9a11193ba4fb2e27f0257545ded5fd35fa0b13a7a07b49545efab5348f6",
+      "change": "Owner-approved public-release text; publication date added to CITATION.cff.",
+      "rc1_source": "LICENSING.md",
+      "rc1_sha256": "5b0e71aa2be344eff937302425be099e4201acace76ed384cae311a842b5c43b"
+    },
+    {
+      "path": "PROOF.md",
+      "origin": "rc1",
+      "source": "PROOF.md",
+      "sha256": "d5886070a7e5184c654677b311d57790daa1dfe8f64b00357c21e4fa19acd983",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "rc1_change": "new reader material"
+    },
+    {
+      "path": "README.md",
+      "origin": "release",
+      "source": "README.md",
+      "sha256": "a64d5d7cfb20705448094fa317c4dc35b67ab514f211da09302132bd28bfef2e",
+      "change": "Owner-approved public-release text; publication date added to CITATION.cff.",
+      "rc1_source": "README.md",
+      "rc1_sha256": "d75a8648017c6e2fb5c7b2f674d9a65c5942ad18b4f0fa40c5b6fd984f8f7540"
+    },
+    {
+      "path": "data/statcert_S0_int.mu",
+      "origin": "accepted",
+      "source": "data/statcert_S0_int.mu",
+      "sha256": "27742fe0f8133e04e497df644dea6e5296941801933a133a8c83e6777dfa164a",
+      "change": "byte-identical"
+    },
+    {
+      "path": "data/statcert_S0_int.pi",
+      "origin": "accepted",
+      "source": "data/statcert_S0_int.pi",
+      "sha256": "36736222934a9ed07e3be429b00b47a9459d52814a213f0ab415eacff0b6d334",
+      "change": "byte-identical"
+    },
+    {
+      "path": "data/w150.txt",
+      "origin": "accepted",
+      "source": "data/w150.txt",
+      "sha256": "6f2e02f373e756899955a91d6bd302aad19c27cf1a7fcfe98943efd73f3c3d2d",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/.gitignore",
+      "origin": "accepted",
+      "source": "lean/.gitignore",
+      "sha256": "fde850d24186b6e99c8c0debd641fb3ab85198b109eb66f71a1fea02bd6ea1b3",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33.lean",
+      "sha256": "1ab0f560938c21120b723a8956467e3334b34421531bc3a1cf84b95b3c67e309",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Audit.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Audit.lean",
+      "sha256": "6e79e78d8ebc0a52f8a22c631cb224bc47cbacf3084f1cfa22565d06d32711f6",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Automaton/Data.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Automaton/Data.lean",
+      "sha256": "9ba3ea1197df4f8f9ce603f1b90efe818ac5db5a7e2cb133aeb60eaa667369b4",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Automaton/OneOpening.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Automaton/OneOpening.lean",
+      "sha256": "7bbaff07586206c17265d532ea6ce8b00c830eae93af8a7a26759d4b065276d6",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Automaton/Step.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Automaton/Step.lean",
+      "sha256": "5b5a5e24acfde109bb73f768dabf7a868f88ba2a5eb5b70f06211be15abc7cf2",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Automaton/Telescoping.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Automaton/Telescoping.lean",
+      "sha256": "e2ff1f27ba7f435a498415ed3d088130be4f4f4460a49c15a2fb3020ad7e7342",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/AllPages.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/AllPages.lean",
+      "sha256": "dc73f87416317a71dd570cbd7ef64b5d24ba98233679ec76470efb03ca808836",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Catalogue.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Catalogue.lean",
+      "sha256": "dc98c5b1f2045bdc8ea0f4713822540ca74e6cb7db48a69fa942be1073646806",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Check.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Check.lean",
+      "sha256": "4a640d0f4c25c32495e0f8150632cf55dcadb4821ec3d206697eb20d34114547",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Code.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Code.lean",
+      "sha256": "dc264272b32db0e0e5619208f3e6fd9d7d4477f03e808fc5f1dd0deaad1b1889",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Data.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Data.lean",
+      "sha256": "fc8aff38adc12c99e0d9f0cb941f0ee0abf9326a374adf1277f29aa541274caf",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Indexed.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Indexed.lean",
+      "sha256": "bc15c7e4391a84833c203bd745f17ccb380dd06d774bb97022e8bf10990a03b9",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/IndexedExample.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/IndexedExample.lean",
+      "sha256": "3b06eb9b64d2b7bb2d9ce63fbccec2e4b34b26ba3f55e3b6b13d032a5fbc87bb",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P00.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P00.lean",
+      "sha256": "4f7f4cc099c14965cc8bd82e6c913500f1a24a37abd1011d3bbc6b60f91dd4ef",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P01.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P01.lean",
+      "sha256": "74c0a1057d45b22e9a6c98876934aa664de01f4fb78c872e4f02fc245858098c",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P02.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P02.lean",
+      "sha256": "3a36f42f42a47941440e3409b3992dd6d0cb118404dd76a9300911c79cb0def3",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P03.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P03.lean",
+      "sha256": "01b9e016a3d6d16f84b1b82534dd5778a2e4f0dbdd359d92cbd779a689321356",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P04.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P04.lean",
+      "sha256": "a10cbb27f2401ee08ed8e3427dedcda0248afa709d549bcbb326d47f46c66675",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P05.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P05.lean",
+      "sha256": "a74a1ea13c9c0d8906a931970d86a66a9df6b66c4a0cce422fc9293b00a3ab69",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P06.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P06.lean",
+      "sha256": "52bfb80fa6e8247f1ed2a1e8794e3db791ec758d218e2e480ddaee5e9371bb8a",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P07.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P07.lean",
+      "sha256": "495e514065c972415ef4667f42c2b5175f833f1805582d0e766dad73c9afc19e",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P08.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P08.lean",
+      "sha256": "ead8d85eea5409b3a306af8bd02873ff5c20ddb790fed94963c06c1cada08bd4",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P09.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P09.lean",
+      "sha256": "54fa8144f5b8cd807febddb12de6412dd8e51a122f2f9233bbc44235b785a983",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P10.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P10.lean",
+      "sha256": "5ade99dda9a10cbd2f93f5538d0898deb1f259cbf35516dfb48d9c1fb6affbe3",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P11.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P11.lean",
+      "sha256": "14483e5f3b198210e34e348caa580aee2a477f0ca1ecd4b9d5b37218a105f7a8",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P12.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P12.lean",
+      "sha256": "dc387c2989e72e05a580f28617831722f00b5238947f5e188b4939f21831d58e",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P13.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P13.lean",
+      "sha256": "00efe4477acb2fc5550978b253e5d6f9f6afb79f69c3a8eac5a7e06cf4ede7ab",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P14.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P14.lean",
+      "sha256": "16cdf2846782c498d29a2a998cb8d304edc1d672344e9f385599c4df24899625",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P15.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P15.lean",
+      "sha256": "6f234b5e98f6fcc3f8feeebf98ec50a8748a683c76fae04e42893d3ba818bacf",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P16.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P16.lean",
+      "sha256": "debb12ddbffbd1f22d2f306d1bf0f93bf43d98acbd2b0f5496b94281273cb959",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P17.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P17.lean",
+      "sha256": "6f237bfa9c5d3baeb52cf1c0966fecc5627bd218cd510be537bdee8fec2212a9",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P18.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P18.lean",
+      "sha256": "6598a8f60315a6ef17b823aedccc0cc5259c96a1982613c7cc1be150df8bf23a",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P19.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P19.lean",
+      "sha256": "de8000d300c401fb875d236d9dfda7e757e0fcb72c1bd4a693d93d6f98813722",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P20.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P20.lean",
+      "sha256": "af67657e9c39eecfab44d67d38b1b63fdf912bc6307814a06deb3088cbb77500",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P21.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P21.lean",
+      "sha256": "5bc4b31a2ecc3f4b4c4dbd0306544a9a5d0bf6ce7a4586bce20b44e2fa67c54c",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P22.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P22.lean",
+      "sha256": "1ba49bca01b7d9e9d78cf5fd33985a1e20e13597faa3db304b3b0a3d716e4c37",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P23.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P23.lean",
+      "sha256": "223df5190bf8ed5a01b9fd3ab80657b38fbefa6465e2d91f92b735d5715f970e",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pages/P24.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pages/P24.lean",
+      "sha256": "03ac3a2f5fef34ce1dea80de526450ee64ee56440f1eaa9aa596e6fe395e4fa1",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Certificate/Pilot.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Certificate/Pilot.lean",
+      "sha256": "476922099bfd2cc80197b7aa1630a0c7078022d940df7ddc22b54c681c0e9453",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/CheckFree.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/CheckFree.lean",
+      "sha256": "aa8a2d4b124c9963f3fb48100fddaadb8e25ce0fe88ed28b2c49735b50aff7ce",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Controls.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Controls.lean",
+      "sha256": "5f3c5a27bd2fb191b42d8e9bd59ac7a7b1c61a1ff805c16b5ab7cf3f5b68f807",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Exact.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Exact.lean",
+      "sha256": "c43e2c3b3410f5e147be2059e1c5f20218816e243d6942f1e811329fd7cfb5a9",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Normal.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Normal.lean",
+      "sha256": "8849b1b0e4cea14b35044f45acb3eb24fba267a4cd8bc2c338ae97ed1e4cb01d",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Overlap.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Overlap.lean",
+      "sha256": "9dd858e0e51c78c6c04dc5e68c991d183aafacdc3d7ca8c8f12e95890d1e9a4a",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Smoke.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Smoke.lean",
+      "sha256": "8ffc03bb015a6c0260deb491adc6499e75538f7a86663496e9d0a62b2cefd9fd",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/UpperBound.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/UpperBound.lean",
+      "sha256": "4ed4fc0a67c865372c5c7ba11e982a517c33805de9247b93095d0e043b170f30",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Window.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Window.lean",
+      "sha256": "8fbcb34d6f9384b5d37f94f028438fd39b010c46072ae84dd2c25a34e1b1eb51",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Witness.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Witness.lean",
+      "sha256": "dd3b8cf4fdc117377a0187f54b5c8785461c513d7cd99335f2cd232ecd5d0029",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/WitnessExamples.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/WitnessExamples.lean",
+      "sha256": "7ab6a7fd454701a66e3c1924178fe635de7156178dbaefe1d97604fc95032223",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/ZiminF33/Words.lean",
+      "origin": "accepted",
+      "source": "lean/ZiminF33/Words.lean",
+      "sha256": "96b876a11b8be42f39f5ac3ed9c8c166971d68b9cb09763acef9d44badbba356",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "origin": "accepted",
+      "source": "lean/lake-manifest.json",
+      "sha256": "69418168338ecabf4f7eea3c467268fdda3577fabb07d48941cc690ff489746a",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "origin": "accepted",
+      "source": "lean/lakefile.toml",
+      "sha256": "9ce7d656207d7e835eda8e43f7b8adea9c93871ca1aca781f0c9f61929821900",
+      "change": "byte-identical"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "origin": "accepted",
+      "source": "lean/lean-toolchain",
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+      "change": "byte-identical"
+    },
+    {
+      "path": "tools/gen_pages.py",
+      "origin": "accepted",
+      "source": "tools/gen_pages.py",
+      "sha256": "30961d8e47b5c520b15729705192620a87c4ae1d61169dcce9beb1c9f505d9d2",
+      "change": "byte-identical"
+    },
+    {
+      "path": "tools/gen_table.py",
+      "origin": "accepted",
+      "source": "tools/gen_table.py",
+      "sha256": "15676c119e64aad60b66c45e9ba63717c0a1bc98742ba7bfc1f5b140fcac0132",
+      "change": "byte-identical"
+    },
+    {
+      "path": "tools/gen_witness.py",
+      "origin": "accepted",
+      "source": "tools/gen_witness.py",
+      "sha256": "e46f45a3570de56674c2616d91959c586e20c71fb29e9604577102c847dca67c",
+      "change": "byte-identical"
+    },
+    {
+      "path": "verification/EXPORTS.sha256",
+      "origin": "rc1",
+      "source": "verification/EXPORTS.sha256",
+      "sha256": "11129b04d0bc093864ab3495abd0de492a39286dcd61813a2cef15597a065208",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "derived_from": "m6/export/",
+      "rc1_change": "SHA-256 of each of the four decompressed accepted NDJSON files, with the original filenames."
+    },
+    {
+      "path": "verification/M6_REFERENCE.lean",
+      "origin": "accepted",
+      "source": "m6/reference/M6_REFERENCE.lean",
+      "sha256": "4c2b8824adfeec2488277d47f2b40ba7bb0b6343c5c160f7a768957a6552047e",
+      "change": "byte-identical"
+    },
+    {
+      "path": "verification/README.md",
+      "origin": "release",
+      "source": "verification/README.md",
+      "sha256": "f250fcbc6f6cfb197fec12c531371bf2cc789dffc37cfd138dc9fd61a1e7daff",
+      "change": "Owner-approved public-release text; publication date added to CITATION.cff.",
+      "rc1_source": "verification/README.md",
+      "rc1_sha256": "ad8915a126e3e788e2129231d6533dbbbca479ad9e014fc3b585dc285d98404f"
+    },
+    {
+      "path": "verification/RESULTS.md",
+      "origin": "release",
+      "source": "verification/RESULTS.md",
+      "sha256": "452891dc693081e3da3e22abe4b11c7ff457563311fb8345f76c6fca75036df0",
+      "change": "Owner-approved public-release text; publication date added to CITATION.cff.",
+      "rc1_source": "verification/RESULTS.md",
+      "rc1_sha256": "284c35949896451fb09d7f271792c00be3aa74606b34a93c8b9203235d11e34b"
+    },
+    {
+      "path": "verification/build.sh",
+      "origin": "rc1",
+      "source": "verification/build.sh",
+      "sha256": "4129008de823c0299f28b63e81f2cd7e58f32655824d370dbe254f51c113f694",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "rc1_change": "new reader material"
+    },
+    {
+      "path": "verification/check_data.py",
+      "origin": "accepted",
+      "source": "checks/independent/check.py",
+      "sha256": "46849433333bcfd4a4adc202a81948f5741fc0c3bde7ac9c17e1e527ac9d10e0",
+      "change": "byte-identical"
+    },
+    {
+      "path": "verification/check_generated.py",
+      "origin": "rc1",
+      "source": "verification/check_generated.py",
+      "sha256": "c2e51c81af87d267b804aadb91901945c87f5c7b7aed980234006e3c5fdfa684",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "rc1_change": "new reader material"
+    },
+    {
+      "path": "verification/controls.py",
+      "origin": "rc1",
+      "source": "verification/controls.py",
+      "sha256": "56abab064cacc82f783a249528107e8f239a4c25cab5dec604854765613b8801",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "derived_from": "m6/tools/controls.py",
+      "original_sha256": "26bfa7f3e1a0bd12bbeaee9abb9edc7c8769e36a50b93d9cda2e7a6b1772e8a1",
+      "rc1_change": "Usage text and executable locations parameterized. The four tests and their assertions are unchanged."
+    },
+    {
+      "path": "verification/declaration_order.py",
+      "origin": "accepted",
+      "source": "m6/tools/declaration_order.py",
+      "sha256": "96e5321c3a57bc449aff9b3130db73937f8a24c51ce3bbb6f112d35710360bc5",
+      "change": "byte-identical"
+    },
+    {
+      "path": "verification/kernel.sh",
+      "origin": "rc1",
+      "source": "verification/kernel.sh",
+      "sha256": "af635b6ec72c7e9692f64ef65b3f1edec7863da68be7ed8ff7f1ef14553c44ca",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "rc1_change": "new reader material"
+    },
+    {
+      "path": "verification/setup-kernels.sh",
+      "origin": "rc1",
+      "source": "verification/setup-kernels.sh",
+      "sha256": "62fe02e86fb6e3dcf901c1b52a8f595285403a2ed2a686f4eac08c4bc4d65142",
+      "change": "Byte-identical to the independently accepted RC1 reader material.",
+      "rc1_change": "new reader material"
+    },
+    {
+      "path": "verification/statements.py",
+      "origin": "accepted",
+      "source": "m6/tools/statements.py",
+      "sha256": "244d087f28c2d6a2a17d7a5f665cf3a6f2af7806bd401ffff6a8e1d5413df55b",
+      "change": "byte-identical"
+    }
+  ]
+}

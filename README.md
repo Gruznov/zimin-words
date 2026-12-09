@@ -18,6 +18,7 @@ For positive integers $n$ and $q$, we write $f(n,q)$ for the least integer $N$ s
 | Exact value | Formal proof | Reproducible checks | Paper | Release |
 |---|---|---|---|---|
 | $f(4,2)=18615$ | [Lean 4](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/Zimin/Main.lean); [independent kernel check](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/INDEPENDENT_CHECK.md) | [Verification kit](https://github.com/Gruznov/zimin-f42/blob/v2.5/kit/README.md) | [Manuscript (PDF)](https://github.com/Gruznov/zimin-f42/releases/download/v2.5/zimin-f42-v2.5.pdf) | [v2.5](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) |
+| $f(3,3)=151$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/lean/ZiminF33/Exact.lean); [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/README.md) | In preparation | [f33-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) |
 
 ## Binary words avoiding the fourth Zimin pattern
 
@@ -30,6 +31,14 @@ The [released package](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) c
 - **Read the result:** the [reader brief](https://github.com/Gruznov/zimin-f42/blob/v2.5/paper/READER_BRIEF.md) introduces the theorem and its proof.
 - **Check the computations:** the [verification-kit instructions](https://github.com/Gruznov/zimin-f42/blob/v2.5/kit/README.md) describe the checks and how to run them.
 - **Check the formal proof:** the [Lean instructions](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/README.md) describe the build and verification procedure. The released formal theorem was checked by Lean and independently by [nanoda](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/INDEPENDENT_CHECK.md), a Lean kernel implementation written in Rust.
+
+## The exact ternary threshold for the third Zimin pattern
+
+Every word of length 151 over a fixed three-letter alphabet contains an instance of $Z_3$, and there is a word of length 150 that avoids it. Thus $f(3,3)=151$.
+
+The [released proof package](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) contains the Lean formalization, the avoiding word, the upper-bound certificate and the tools needed to reproduce the checks. The formal theorem was checked by Lean and independently by the Rust kernel nanoda. See the [proof guide](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/PROOF.md) and [verification results](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md).
+
+The proof package is released separately from the planned paper on exact thresholds for the third Zimin pattern.
 
 ## Citation and licences
 

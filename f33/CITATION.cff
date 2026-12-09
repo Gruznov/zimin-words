@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: software
+title: "A Lean proof of the ternary Zimin threshold f(3,3) = 151"
+authors:
+  - family-names: Gruznov
+    given-names: Mikhail
+version: "1.0"
+date-released: 2026-12-09
+message: "Cite this proof package by author, title, version and the versioned release URL."
+url: "https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0"
+repository-code: "https://github.com/Gruznov/zimin-words"
+abstract: "A Lean 4 proof that 151 is the least length at which every word over a fixed three-letter alphabet contains a nonerasing image of the third Zimin pattern as a contiguous factor. The package includes a length-150 avoiding word, a finite certificate for the upper bound and independent kernel verification scripts."
+keywords:
+  - combinatorics on words
+  - Zimin patterns
+  - pattern avoidance
+  - computer-assisted proof
+  - Lean 4
