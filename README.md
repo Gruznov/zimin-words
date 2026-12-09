@@ -33,11 +33,11 @@ The [released package](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) c
 
 ## Citation and licences
 
-Please cite the paper or the specific release used. The result package provides [citation metadata](https://github.com/Gruznov/zimin-f42/blob/v2.5/CITATION.cff).
+Please cite the relevant paper or a specific release when referring to a result or using its accompanying materials.
 
-The text of this README is copyright 2026 Mikhail Gruznov and is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+The text of this README is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Linked materials carry their own licences. For the $f(4,2)$ package, programs and the Lean development use Apache-2.0, while the paper and data use CC BY 4.0; see its [licensing information](https://github.com/Gruznov/zimin-f42/blob/v2.5/LICENSES.md).
+Papers, code, formal proofs and data may carry different licences. Please refer to the licensing information accompanying each work or release.
 
 ## Use of AI systems
 
