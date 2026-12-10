@@ -19,6 +19,7 @@ For positive integers $n$ and $q$, we write $f(n,q)$ for the least integer $N$ s
 |---|---|---|---|---|
 | $f(4,2)=18615$ | [Lean 4](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/Zimin/Main.lean); [independent kernel check](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/INDEPENDENT_CHECK.md) | [Verification kit](https://github.com/Gruznov/zimin-f42/blob/v2.5/kit/README.md) | [Manuscript (PDF)](https://github.com/Gruznov/zimin-f42/releases/download/v2.5/zimin-f42-v2.5.pdf) | [v2.5](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) |
 | $f(3,3)=151$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/lean/ZiminF33/Exact.lean); [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/README.md) | In preparation | [f33-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) |
+| $f(3,4)=1099$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/lean/ZiminF34/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/README.md) | In preparation | [f34-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f34-v1.0) |
 
 ## Binary words avoiding the fourth Zimin pattern
 
@@ -39,6 +40,14 @@ Every word of length 151 over a fixed three-letter alphabet contains an instance
 The [released proof package](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) contains the Lean formalization, the avoiding word, the upper-bound certificate and the tools needed to reproduce the checks. The formal theorem was checked by Lean and independently by the Rust kernel nanoda. See the [proof guide](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/PROOF.md) and [verification results](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md).
 
 The proof package is released separately from the planned paper on exact thresholds for the third Zimin pattern.
+
+## The exact four-letter threshold for the third Zimin pattern
+
+Every word of length 1099 over a fixed four-letter alphabet has a contiguous factor that is a nonerasing instance of the third Zimin pattern. An explicit word of length 1098 avoids the pattern. Thus $f(3,4)=1099$.
+
+The upper-bound proof starts with a length bound of 1108. It represents the possible attachments at the ends of chains by edges in two copies of the complete graph $K_4$. The resulting count reduces the bound by ten, to 1098, exactly the length of the witness. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/lean/ZiminF34/Exact.lean)
+
+The [proof package](https://github.com/Gruznov/zimin-words/releases/tag/f34-v1.0) includes the witness and the scripts for fresh Lean replay and independent verification by the Rust kernel nanoda. The accompanying paper is in preparation. [Verification results](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/RESULTS.md)
 
 ## Citation and licences
 

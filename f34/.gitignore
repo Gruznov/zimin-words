@@ -1,0 +1,4 @@
+.tools/
+.verification/
+lean/.lake/
+__pycache__/
