@@ -17,7 +17,7 @@ For positive integers $n$ and $q$, we write $f(n,q)$ for the least integer $N$ s
 
 | Exact value | Formal proof | Reproducible checks | Paper | Release |
 |---|---|---|---|---|
-| $f(4,2)=18615$ | [Lean 4](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/Zimin/Main.lean); [independent kernel check](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/INDEPENDENT_CHECK.md) | [Verification kit](https://github.com/Gruznov/zimin-f42/blob/v2.5/kit/README.md) | [Manuscript (PDF)](https://github.com/Gruznov/zimin-f42/releases/download/v2.5/zimin-f42-v2.5.pdf) | [v2.5](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) |
+| $f(4,2)=18615$ | [Lean 4](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/Zimin/Main.lean) · [independent kernel check](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/INDEPENDENT_CHECK.md) | [Verification kit](https://github.com/Gruznov/zimin-f42/blob/v2.5/kit/README.md) | [arXiv:2612.15624](https://arxiv.org/abs/2612.15624) · [PDF](https://arxiv.org/pdf/2612.15624) | [v2.5](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) |
 | $f(3,3)=151$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/lean/ZiminF33/Exact.lean); [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/README.md) | In preparation | [f33-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) |
 | $f(3,4)=1099$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/lean/ZiminF34/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/README.md) | In preparation | [f34-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f34-v1.0) |
 | $f(3,5)=10631$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/lean/ZiminF35/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/README.md) | In preparation | [f35-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0) |
@@ -26,9 +26,9 @@ For positive integers $n$ and $q$, we write $f(n,q)$ for the least integer $N$ s
 
 Every binary word of length 18615 contains an instance of $Z_4$, and there is a binary word of length 18614 that avoids it.
 
-The accompanying paper is *Binary words avoiding the fourth Zimin pattern: the exact threshold f(4,2) = 18615*. It has been submitted to arXiv; the public arXiv reference will be added after announcement.
+**Preprint** · Mikhail Gruznov (2026). *Binary words avoiding the fourth Zimin pattern: the exact threshold $f(4,2)=18615$.* [arXiv:2612.15624](https://arxiv.org/abs/2612.15624) [math.CO] · [PDF](https://arxiv.org/pdf/2612.15624) · [DOI](https://doi.org/10.48550/arXiv.2612.15624)
 
-The [released package](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) contains the manuscript, the extremal word, verification programs and the complete Lean development.
+The [released package](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) contains the [manuscript PDF](https://github.com/Gruznov/zimin-f42/releases/download/v2.5/zimin-f42-v2.5.pdf), the extremal word, verification programs and the complete Lean development.
 
 - **Read the result:** the [reader brief](https://github.com/Gruznov/zimin-f42/blob/v2.5/paper/READER_BRIEF.md) introduces the theorem and its proof.
 - **Check the computations:** the [verification-kit instructions](https://github.com/Gruznov/zimin-f42/blob/v2.5/kit/README.md) describe the checks and how to run them.
