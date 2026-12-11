@@ -1,0 +1,1280 @@
+{
+  "title": "A Lean proof of the five-letter Zimin threshold f(3,5) = 10631",
+  "version": "1.0",
+  "tag": "f35-v1.0",
+  "upstream_repository": "https://github.com/Gruznov/zimin-words",
+  "scope": "All regular files except this inventory. The detached archive digest also covers this file.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 823,
+      "sha256": "d6adb65db3c4c00cdc03454a944d809b2963966f9828b920c85e8ab4c9540e26",
+      "rights": "CC-BY-4.0",
+      "public_sources": [
+        {
+          "public_path": "f34/CITATION.cff",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "632af69c521d15b20a056d28ee945a22ae9178ce49bfc2605151c0f7c7139678"
+        }
+      ]
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "rights": "Licence text as supplied by the licensor",
+      "public_sources": [
+        {
+          "public_path": "f34/LICENSES/Apache-2.0.txt",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "rights": "Licence text as supplied by the licensor",
+      "public_sources": [
+        {
+          "public_path": "f34/LICENSES/CC-BY-4.0.txt",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+        }
+      ]
+    },
+    {
+      "path": "LICENSING.md",
+      "bytes": 2542,
+      "sha256": "b90745084af2269b7035fe193d8e86ae6246838d14dd770fd86040c0a0fc06a7",
+      "rights": "CC-BY-4.0",
+      "public_sources": [
+        {
+          "public_path": "f34/LICENSING.md",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "fa3978574c9c7157c4f796844e2683aabb6ba360b795b1693d7aad48faa59e65"
+        }
+      ]
+    },
+    {
+      "path": "PROOF.md",
+      "bytes": 11083,
+      "sha256": "5c6c53a75074da7d92ed78dc60cab1de1f315cba563793fdbb3069585300c25d",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3155,
+      "sha256": "3d25be6be492fefd03f10f771e740f4ec930da97f8b9d6c095753c2ceed31c67",
+      "rights": "CC-BY-4.0",
+      "public_sources": [
+        {
+          "public_path": "f34/README.md",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "84d26fb22215be0240b657bcc33076bac5b76a2277e64afbac075e530326afca"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/Anchors.lean",
+      "bytes": 207759,
+      "sha256": "f3681ba4adeaca97ca8a3421eb035da5ac99e9a1f463d0ff54b1eb483aa2a239",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/CheckFree.lean",
+      "bytes": 3893,
+      "sha256": "0d7a56ac98e7063afed086e3a2f0607689622068ff471a1c1a67ca622bbb9f6d",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/CheckFree.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "6623464917eb677a65a512151e342b67215d46721962b93bb56fafd439ac323d"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/Cover.lean",
+      "bytes": 3529,
+      "sha256": "f61f526e6a0109a9cf7fcf32462ed1f665a34043a004067e875e0607bb3cd306",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/Cover.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "31ecae0104b1a0de45a13f13203639ba91182f9ab6743d2ebc31d7d1dd57fddd"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/Data.lean",
+      "bytes": 915,
+      "sha256": "b459c4eaee9ad2bade8b6ff11d673cc09edd889a921b56a738dcef012ddff7af",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/Data.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "db9a3e635b5a03f03b2a7945ea0b4d481767ca6a208678aa9e4d46816402a752"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/Exact.lean",
+      "bytes": 861,
+      "sha256": "4e0dd04ea884952c7f965177d8818aba38bf7dc236159ab6e090548e45ad7006",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/Exact.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "96a2e1063061934e0364aefd54ba6b47387e19c4693a75519e81599c062196b1"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L2/Budgets.lean",
+      "bytes": 301,
+      "sha256": "e9d2aa2107ae74bf6eace37fd3953034712942fe51c9ea56b3b8d7f9a2803d20",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Catalog.lean",
+      "bytes": 1801,
+      "sha256": "97b9d5f3557cc0ccf456580443b4744b4e82edb30d06d853e6f9b0f0b0038bfe",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Classification.lean",
+      "bytes": 858,
+      "sha256": "c66d48d59673241ae82742e2a34b3d98034aba0aa7aedf5918778507d95ca699",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Controls.lean",
+      "bytes": 2479,
+      "sha256": "99de1431d4107e05dde7015980b0aa5c3f51394279cd37d6e21809c586ffdde7",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Cover.lean",
+      "bytes": 5423,
+      "sha256": "1175e8029bdccc9b6346b084f19962469067f9867c7131bcca4a114293b51e80",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Examples.lean",
+      "bytes": 5476,
+      "sha256": "c6ddc66ac8cd3eb12a57ee2bf687cbc48a93a87993de7bc80dd900120717169a",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Final.lean",
+      "bytes": 28,
+      "sha256": "7a2b69a76b2e9ef1dc741851e9f56a089f88a97518e1a2408b14eeac73b38b3a",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Model.lean",
+      "bytes": 3864,
+      "sha256": "e70cc4cc3d1a95dd0fe12920225d7ddb95ff4737f0fd4242dc5fe444bbabb3ea",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Reference.lean",
+      "bytes": 7942,
+      "sha256": "ce081e03e96be9e48657407770350a38e0e152c5af3c68cb1a04ccd5e13b14e2",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Result.lean",
+      "bytes": 2741,
+      "sha256": "bdf3340730e7ff2b5d60bc26d2c3466c4a72cf03cdf4dca772a71bc513508129",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L2/Tree.lean",
+      "bytes": 2916,
+      "sha256": "fc3de981b8a1033e7a12f790b0dc1e89ff1c88d0a16fcd22a75d4f9edb9da0e1",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L3/Certified.lean",
+      "bytes": 2013,
+      "sha256": "79978b3b2e282e07b8cd7b406328367e4feb2120ff94ed60f8e506759fca8a86",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/Certified.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "e48be9e54a90208f181de556549ff8865e80e0ff274649de3ae229ad56c91a24"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ChainAlignment.lean",
+      "bytes": 3236,
+      "sha256": "02e2a122f1eb8e1363d9fee2dc11dfca985b06b56d05d4e0f1002e5a0dc4b7cf",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ChainAlignment.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "27522c8e120dfbdcb7d1262614c3659c3392118ce9e546ffd40a8a4768c37131"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ChainInterval.lean",
+      "bytes": 7952,
+      "sha256": "b1288a90b37f46abb02015bf47e552fdd663f3dcd1a8aa5aace1becb868c0907",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ChainInterval.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "be3e6a027e7e819c223a087bc2ee5c30e4da518d294049b56aa5d6d1907582da"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ChainLabels.lean",
+      "bytes": 3794,
+      "sha256": "51a2c7de5c5dae06096ad0ae6b21196678780ce4fdaa921c91b7feb369dbfb90",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ChainLabels.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "2183f5c3eaf7f8af0d0da702e5e7a00c0f5406030add9c5e2518c159d76b9c97"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ChainStructure.lean",
+      "bytes": 5187,
+      "sha256": "16ff5875fc623e4cedfe7ebf5e9eabdc703e4890e47399b16557f4b5f04f618e",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ChainStructure.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "5459677860e29b47cf1a4127cb6f4c0ac60acf2a01ab1bd10d10d3890aebd3ca"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/Chains.lean",
+      "bytes": 3385,
+      "sha256": "700da7934d84d9d85c0ce889f104a03216303239fe89a04131efccca62af249e",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/Chains.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "398ee0d55eb8b8f05d108e4f9188a168c38712f02ed58b33cbfad193e6bfee18"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ChainsPeriodic.lean",
+      "bytes": 7767,
+      "sha256": "56785a3980d804d567479692c03e5125625155c6e2683474d1db6e325229ac63",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ChainsPeriodic.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "29ca868c88503ee730bec80f710838f531a967565a1186f9bb21c90a22cdae42"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/Cut.lean",
+      "bytes": 20720,
+      "sha256": "8a7b5ba12ae8618aa9e34035a2849547a3c7d37572edc7b0ff6eb3d225f35412",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/Cut.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "9a71dc1ebc1a7a4656d3655603085ee367111f4c4052a4f71d0f3156455b748f"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/CutGeometry.lean",
+      "bytes": 6915,
+      "sha256": "7023a1e7529b9474e4891b2b6b46f389da41b65dbcd8e90a1e91f0247490aa6e",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/CutGeometry.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "381207ca178f3480ebba733a296da69e31a762eb235e482b4dde411e0c377e03"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/CutShort.lean",
+      "bytes": 5506,
+      "sha256": "c71749f96afafa2668333917e6b9203d7036e9557448d0b968cd821ad1c01e2f",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/CutShort.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "a9accc8f2c45cfde8c0dcbe3b66fc5c79e0a59986dd5e4cc96cb31e92c92d64c"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/Final.lean",
+      "bytes": 1448,
+      "sha256": "bb154dbfe3a5b6ecba6cc99022dbd2b09be7f305d93fed082699003f843e5b5e",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L3/LabelCounts.lean",
+      "bytes": 1294,
+      "sha256": "e5199367128b149e522d9d82a0d2c3fb66c5b4b2278822d788b623bac1e1b4ff",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/LabelCounts.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "879e8ecf305f2e9cfcf9f15bddcb78eac844e2b57ec465c6c5ce37f3e4287523"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/Occurrences.lean",
+      "bytes": 8696,
+      "sha256": "6877bd4a25b399ef74d4eda3142a955c4328d88d45c4150c72a086087afb4db8",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/Occurrences.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "748defb21864132a1bbee40846bb53e916931094c4d318061949a97e2371c6e0"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/RepeatPiece.lean",
+      "bytes": 6668,
+      "sha256": "90b7dcfe267e49b79af40578138cf6e2e3ef04d340052a251df7dc5ba8ff63b1",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/RepeatPiece.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "eef4601a1d586221a4835155537845076bad51d21f32a3a431ff37417eff6ac6"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/Scan.lean",
+      "bytes": 8136,
+      "sha256": "ef546aeeacfbeaccc16deb52ccab3d517ba24c36425b647c1ec410cf7d7b52ed",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/Scan.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "56e04cd0be14121bce9c8ceb4138b9e2c6707ac7a3d70a039b0b47f762f84f1c"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ScanEndpoints.lean",
+      "bytes": 3204,
+      "sha256": "b63d9ad7b015c3da1adf26ed1f5964106797b0b0f418ed1449ee5dc0dc885d78",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ScanEndpoints.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "4e0ac7a6614ccf70ba9ff2f884894594a51d4d5f8296745f773fb505c7dfc5ca"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ScanSound.lean",
+      "bytes": 5871,
+      "sha256": "af36ed1202c1f5312edba3b29e078c84eb6aaea79974464c9bb75775b0657ac5",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ScanSound.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "596e194e42b5b20bc5273e2077a32a4cf8615614d045a3c03f1ca2638867d0f8"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ScanSpec.lean",
+      "bytes": 5451,
+      "sha256": "551773b0fac061d8fa145257457662bfd56017f978042b3e8452617871c1f105",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ScanSpec.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "abde3b99f5a97421de6e81ea229d5a950f98c8504e6fdcddd7573d772cbfdcd6"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/ScanTransition.lean",
+      "bytes": 3411,
+      "sha256": "923d5cf63d5d80d505a48f6f7bf0ab33890eb19a7d3499b075322b83a5ba3c8b",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L2/ScanTransition.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "cbf0e676583fcef74d589e2d588b0b17637693c32a69193783709cabec42ae1f"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L3/Windows.lean",
+      "bytes": 6055,
+      "sha256": "d979a308ae53f51f090cfaa25f165c3e7e98f036ec1fc95507dac1ff7a647c9e",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L4/Accounting.lean",
+      "bytes": 4493,
+      "sha256": "727265012bf7835b9c38f3e7535dbc2d13be64b7ff81f332d01b96f2e438b8aa",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Accounting.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "9cbb1be80c3f08564deeeb942dd4e724b84f0ed93e3bb5b857eb5d2e48110ffc"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Balance.lean",
+      "bytes": 4062,
+      "sha256": "c15a65afd15671787ccccc4ea1e0dd19619e7d9e7137fc8e37910d36c1a21c96",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Balance.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "4beb92156ed709553b1870cdd59d1a3acc3374c9d78d8425c002c4683f20f03d"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Costs.lean",
+      "bytes": 6203,
+      "sha256": "129f9ed1b5670bcfdd99d24612126a94f95ae1ddb148c4934bf7cd5c29143990",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/ChainCosts.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "f5464a6c8377c5ca776c9b23ef1e271b2df08d4b94fade34177de603d10778ac"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Final.lean",
+      "bytes": 2442,
+      "sha256": "38b0f6f37c34c9c54888c93c60ef05d2a62743caad2741177a609c749e398d63",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L4/Finite.lean",
+      "bytes": 442,
+      "sha256": "aaa0d977652bb07df13cc611472d56ca642536aea33018c11cc95924b5a26194",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Finite.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "8abcd05b26cdadd69f4e74cc06235152d860399190c51aa76818ba8fd1e7e06f"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Geometry.lean",
+      "bytes": 6340,
+      "sha256": "c63663ecd9ed28255bbbfcf45ac9861eba4c7c855fb35e924fcc1944f14ab457",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Geometry.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "b44011bd4ffd484ea06977fe1887cf59186be51f2022547e22a93504baf6a26f"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Laws.lean",
+      "bytes": 5244,
+      "sha256": "c684774f4e8bb290ba7476472e22d079cd14553edf517173d0a5040eeae659af",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Transitions.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "74bea4fadfe1971c229c0d24e676b160728e6aa6d19b0c08d2c5050495213658"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Marks.lean",
+      "bytes": 4187,
+      "sha256": "d99aa05f2081e063c980738efb2345cac38af0fb86a6b1c621ddeea2206a8619",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Marks.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "e13372df5f57ad70d8074e2fc38b3077eafae5bd4fbbe20957b84c9ad67ca696"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Multiplicity.lean",
+      "bytes": 2471,
+      "sha256": "beef9bbac4128b5dea5109e2c249a665acb17de2c80412737c72205ca0cf5d77",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Multiplicity.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "69be703bfc6ee379f9e5b5d60a4ad764284f4d0a7d8a1131c47b9e5a6b4e8343"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Partitions.lean",
+      "bytes": 6733,
+      "sha256": "aa779baf95c42aa9ce7aa939846322f135fb8dc789d8e256518c16b4acacaf01",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Partitions.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "cb8120235006ab32f8cff8d37726eee7496b705a235bfae320b0b4d927d224e6"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/PhaseTable.lean",
+      "bytes": 918,
+      "sha256": "464b95b63bf9be4385068cc458ecc30958d678b99597c047527008bf996fd221",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L4/Phases.lean",
+      "bytes": 4043,
+      "sha256": "0e96f8a1647e2fb9e06a3ccd3199b1e6420c04a1e94490509269b2f0231bc36c",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L4/Potential.lean",
+      "bytes": 3871,
+      "sha256": "706bd3f0d29674b90bd13ab5e19774cf4dfc53c9f9caea8010b425ff9f32e33d",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Potential.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "562d52ee8ca15c0a445789be94637a250188b3ad8d89e95cdd5ac94ef7858e8a"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Prices.lean",
+      "bytes": 4512,
+      "sha256": "aaf63a94bbcfa4777e70652317b768c753f03e145a61d97b1e3d1f7afcba9b09",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Prices.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "a2edbbfcb9d7189087008a55675a7a4e91b37a341a32bb23345bca6627443584"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/RealPhase.lean",
+      "bytes": 3231,
+      "sha256": "ed4efe5768649fab29ef8e9debc1df93d63eca7d1cf5e5cd045f003635fdc4fc",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L4/Reserves.lean",
+      "bytes": 6328,
+      "sha256": "58e0d84a11c88f0f9612a853a59ebf134030a05029c51fecb6aafeea78219f82",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Triples.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "b242f360904b1a5553299845fb489e07a511d6984b09d9678bde89e08c4c0091"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L4/Small.lean",
+      "bytes": 3127,
+      "sha256": "caf1935fc55011bbe20f09945f6da93b2d40ad316c7edf7d84e2f62bad91f82d",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L4/Telescope.lean",
+      "bytes": 3002,
+      "sha256": "d23d4654d42d3a506792bf1e2d0aa4993f5b47b502845c41ad4680671f1b045b",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/L3/Telescope.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "5be49d23e8354acd61b4772e536e33b6215cf8403beb5b5bc451eb732345c1a4"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/L5/Address.lean",
+      "bytes": 2396,
+      "sha256": "caef0a89bb1ca788e768531bdd452aab3cf38185182c82d5e8fcd7a854c5bff2",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Band.lean",
+      "bytes": 5606,
+      "sha256": "19697567d8cc00e22c0ab03d38478cf3fff6bf7310224c76fa26308c1b9c18f1",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Blocks.lean",
+      "bytes": 4004,
+      "sha256": "3dd5d2d3e4e5cc2016f227da8f066788d539352114ef0b075ec1311b23926e2e",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Correspondence.lean",
+      "bytes": 2367,
+      "sha256": "4b72f86ef61026bbda1dee5c8ba0d8bb5ff08a96bc29e7b8f8fddecdb2b759f8",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Deficit.lean",
+      "bytes": 2628,
+      "sha256": "c86465a5db8f611e3db5583fab3edd6609f3738cfb253667af057c48e33c2be1",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Final.lean",
+      "bytes": 3059,
+      "sha256": "a453c78b61c6012ff571a94415e89ffa51758fe5ddb860e06346fc1dd8987720",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Interval.lean",
+      "bytes": 4527,
+      "sha256": "fc3c5cad9af7812bb1b805b0a54b6f3d67abea31bb80e523b56b0f816f7ace23",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Ledger.lean",
+      "bytes": 4334,
+      "sha256": "2e1f5d83d00e98409d32b4e26386311544e4b53efacd9f81adf63c49f32c8428",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Masks.lean",
+      "bytes": 3555,
+      "sha256": "9acb7ba88b39ef867c8d3115752a1929ccc989fb597d2f2db1e6f38ffd06494b",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Mirror.lean",
+      "bytes": 3266,
+      "sha256": "839fe83e421098481c927c34557945190ab8a977aa81faa19aa2fb93ea9fa0b6",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Payment.lean",
+      "bytes": 2691,
+      "sha256": "d5c562d8695a82992a5659a896b25a55fc943c516a794e7e19272b9ed502ac0a",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Pieces.lean",
+      "bytes": 5294,
+      "sha256": "2a55cae0957402702be663c8c997917c172e7e789990447d7747e4b249270698",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Reading.lean",
+      "bytes": 4318,
+      "sha256": "46973dee505558aaf4af2bb845ee5db7d41b14c0eb88dfac60e33a2f29dae66c",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Stream.lean",
+      "bytes": 4117,
+      "sha256": "e504adccc736cd4a5e04b2f9cffdb71236d7da75d5264e0902cdfcbb449cb6fb",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Views.lean",
+      "bytes": 3883,
+      "sha256": "6fa9496900d5adb0ad2c6dcc8c6b2731128c6a0695647773ccaf00edd2e29fc6",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L5/Window.lean",
+      "bytes": 5111,
+      "sha256": "f0b3e0c2decac36b28853cd8bb55d6a5187c8c0ca3b2ef35ad9d5732277f7ee2",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L6/Final.lean",
+      "bytes": 1651,
+      "sha256": "cc27ce262df1177d768455b5fcc3171dc0fea1afcf317caf411b624546c42647",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/L6/Pair.lean",
+      "bytes": 1470,
+      "sha256": "fd8a055405600e44b9cfe31b978986e72676d02b9110da84a00da17503977edc",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/Normal.lean",
+      "bytes": 1154,
+      "sha256": "f8fbbf2b945c25fa3412a4f3a990237250da2197a6c3283b53fc94a4944e82e9",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/Normal.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "5b6aa0a80f6f916a9697a5c9a39277a195e1c7fa551775deb2b496528be883be"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/Ranges.lean",
+      "bytes": 6500,
+      "sha256": "11ff4e7d4c6044052cfcd08df01eacc8b7b17d9cd1c76485aa3f2e3d89efeaa1",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/Segments.lean",
+      "bytes": 1050,
+      "sha256": "f15a253f6f0a35b433656fa30a165e010920259396a3c077a53850ae60030c8a",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/ZiminF35/Spelling.lean",
+      "bytes": 281,
+      "sha256": "044c3a1b08bde0641ee831ced8ab655545fc7553fb84ca85693dbf100e4a43a8",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/Data.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "db9a3e635b5a03f03b2a7945ea0b4d481767ca6a208678aa9e4d46816402a752"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/Window.lean",
+      "bytes": 1871,
+      "sha256": "ac777dca5af5d920711b1ad586a3a131b0e7404c604ff5196b32fda38d9ed02e",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/Window.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "dd7f4dd87e9cb98dc5d1f03c02ae09e74b2f5ce54cca5670f3a0d34c3a419fab"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/Witness.lean",
+      "bytes": 752,
+      "sha256": "42b46648bdb23302825a3985e00a6e72c1cc443a13ce405e80ad9f92db71b88d",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/Witness.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "0647eb1b31599f5ca85f545b35c2764bc6204cc4f64f331d6fb19f3777a39220"
+        },
+        {
+          "public_path": "f34/lean/ZiminF34/Exact.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "96a2e1063061934e0364aefd54ba6b47387e19c4693a75519e81599c062196b1"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/Words.lean",
+      "bytes": 7019,
+      "sha256": "6e604fbe119a3e5d4e693c10eb97bcc8cb77681934fffa1720de5308486da210",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/ZiminF34/Words.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "25d7063c4a70fa4a7a5b8e47ef59fab414a8cfe799ad3d45ee62d233526cb9d1"
+        }
+      ]
+    },
+    {
+      "path": "lean/ZiminF35/word10630.txt",
+      "bytes": 10630,
+      "sha256": "2744a8a3179a6fa6f439ebf6cee2243eea0867ec3eee43b6d3bde2963769dd44",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "path": "lean/ZiminF35.lean",
+      "bytes": 22,
+      "sha256": "a3da8b57b1682fea3315f0ae9f03d85dd23b6a7681db27d65dde8056ea3c04d4",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "bytes": 3204,
+      "sha256": "0f69f8036744a69c78ef92ab863b0700f28a7c307833aa69190cbf2853826516",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/lake-manifest.json",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "0cd011aa2c41c5585115a5eb645ca9d4b8496e0b25e600e00b678b917cdd1bb1"
+        }
+      ]
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "bytes": 371,
+      "sha256": "6caef56547f8a73adb2bb72f23888e8fe24b03b117747291a9d6e045b84a2b91",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/lakefile.toml",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "490b08172e110a089f480b490515cad1e5ba3a7fbe26fbbf95fd8dc4b9384287"
+        }
+      ]
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "bytes": 25,
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/lean-toolchain",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+        }
+      ]
+    },
+    {
+      "path": "lean/tests/Audit.lean",
+      "bytes": 1227,
+      "sha256": "e19f94a25edfd98832359688a79ebf20889e9167ea7fe500cebcad2e8f6f74e9",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/Entry.lean",
+      "bytes": 778,
+      "sha256": "a078969010117d77150bfb74aceda18662437e7ffc8c277145cf5114c00bb2e0",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/Export.lean",
+      "bytes": 222,
+      "sha256": "c10e3e1df6030be5f35094fe1cb455f116b2d7b3e0823838df45508e21e53738",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/tests/Export.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "bf13cafdee30c46a9cfe0600e33e40d40d057e96553b0f28e7646284beb72269"
+        }
+      ]
+    },
+    {
+      "path": "lean/tests/Semantics.lean",
+      "bytes": 2092,
+      "sha256": "a3bda1072454d2ed8485e13727428f438dc09e2135f36a44faf8a1ef2ff896d5",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/tests/Semantics.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "c8fe5c9a241543ac5c30dc578f10f5a85512d838f6e33e961621c4f560d68098"
+        }
+      ]
+    },
+    {
+      "path": "lean/tests/l2/Semantics.lean",
+      "bytes": 1204,
+      "sha256": "cda031e4b3f662949a91b4a061308c278e285fd54799e276ac4addc69b7a13d6",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l3/Contract.lean",
+      "bytes": 1047,
+      "sha256": "8b011686b281dfdd8ce6abe267236a5d822a3cfe77be3b967456393eff3e9a30",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l3/Semantics.lean",
+      "bytes": 2676,
+      "sha256": "11ad8f708138b3f1a3d351be11b71cfa9c79feb1e300869cdc423682853f3648",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l4/Contract.lean",
+      "bytes": 1286,
+      "sha256": "2031f578194399616013a916d7e31b626e2983f0e9ac3efed520e84961b153af",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l4/Semantics.lean",
+      "bytes": 3679,
+      "sha256": "a1df840ba8e771598d76d5e05d55dcdd02ee1a59cbd722432d86d89f2651608e",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l5/Contract.lean",
+      "bytes": 1529,
+      "sha256": "747652d351736d29d0603ea087bda590398ba7c5221293c06aed717cd9b5bc8e",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l5/Semantics.lean",
+      "bytes": 3578,
+      "sha256": "5645369376fcbc10f104742a1b3c804f49c4ef143f7a3d9f368bc110733b1a9a",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l6/Boundary.lean",
+      "bytes": 5612,
+      "sha256": "cd03d708494b5d0f30d1e5356b4babb2626b7c9ac46432448076166a380bc55a",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l6/Contract.lean",
+      "bytes": 814,
+      "sha256": "535bab90e0bfaef47da708bedfffcf00716c711146c98f00af473d18d3b73f8e",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l6/Semantics.lean",
+      "bytes": 1876,
+      "sha256": "6c036088f18cf7676f9b783de9fa48115a5a67e9d186d5c2e44e255fb8016fbd",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l6/negative/LowFour.lean",
+      "bytes": 186,
+      "sha256": "31d3ba38f208f8770b116e9c27b378063495da848063c9f12ceb51830eb542f2",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l6/negative/OneDirection.lean",
+      "bytes": 132,
+      "sha256": "70932210f09584d99c588e29e8a715aad691dedfbda77d28ef1f04a26453b36c",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l6/negative/Pair219.lean",
+      "bytes": 178,
+      "sha256": "23fe2c292889b26fdeee4d0f79d324646eaa18fc125e39a1021ef8043ffd495d",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l7/Audit.lean",
+      "bytes": 1679,
+      "sha256": "f9b790dd79e7bae6d812eabeae209ad0df51799765090a633e166f783b32dc1f",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l7/Contract.lean",
+      "bytes": 784,
+      "sha256": "5e627503aabc9a7239514ce29400b0a4ef219564abd5bad656505419f90354d4",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tests/l7/Imports.lean",
+      "bytes": 140,
+      "sha256": "bdceea259fb583ed4de496435b202834b557076eafe7c728ba07abd9553d7cd0",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/tests/L6Imports.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "2e2b8cfbd9d62426434a611a470ce5eb24cbc3bea99fbf49613ae9ca73b9381a"
+        }
+      ]
+    },
+    {
+      "path": "lean/tests/l7/WrongLength.lean",
+      "bytes": 108,
+      "sha256": "905d649e3ef6dda36ba89e8d3df26e530998bdb78a499be51c716ddf5b0efd17",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "lean/tools/anchors.py",
+      "bytes": 3029,
+      "sha256": "ab2fc2bd6846b16c4bbcacadef11db804673ac2d71682b3e90d8ac1da3bc8d7b",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/lean/tools/gen_anchors.py",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "179a805cd4e41b8a9fb6030a12fa10b4c85829b72ad9f018bc48f91e7131f6ee"
+        }
+      ]
+    },
+    {
+      "path": "lean/tools/ranges.py",
+      "bytes": 1729,
+      "sha256": "d06a4b288f91abd8c7e106c560af84b7894913ea90851a73bd6c90930df83781",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "provenance/EXECUTION_INPUTS.sha256",
+      "bytes": 11626,
+      "sha256": "de2dad217086178192115603586d4dd564aaae1935e6335b3e0c7f70397c6083",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "path": "provenance/PROOF_FILES.sha256",
+      "bytes": 10196,
+      "sha256": "41ce29e517e99bc9b807d4f2027e3ec1204913df701d1f8812a569f592647a6e",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "path": "verification/README.md",
+      "bytes": 5278,
+      "sha256": "39a10462cb80d063f7b1328c6b7e46155f524be518a3751cb26435254568bf53",
+      "rights": "CC-BY-4.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/README.md",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "38e01740b93e5b12f1df6526e7b0319764fa22ccec641075b752ae21cd42e0b5"
+        }
+      ]
+    },
+    {
+      "path": "verification/RESULTS.md",
+      "bytes": 4179,
+      "sha256": "a371939337e9103a554e3bd6357b0de3b807e4e0613f12b64a89c015dc376bd5",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "path": "verification/RUN.json",
+      "bytes": 7897,
+      "sha256": "aaddf41791efd4d743ac885b6c6a0f4a38f502bb7cdaa0bdc7c37aa6f2e620ac",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "path": "verification/STRING_ENCODING.md",
+      "bytes": 3152,
+      "sha256": "a46c3d4bf634208c5c9f205891fc5f8afefe79c71a36b771d2e1c2b57a8fc720",
+      "rights": "CC-BY-4.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/STRING_ENCODING.md",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "f7c2e0690b20b39d6214d00284e052cc2c4a02e7da1104b266e9c1c56299dc81"
+        }
+      ]
+    },
+    {
+      "path": "verification/audit/L6Strings.lean",
+      "bytes": 345,
+      "sha256": "d8d8ac09a8ac93f770e083f4cf1ba79fb67c9f885ebf74fa44fadab4269cbf20",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/audit/L6Strings.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "d8d8ac09a8ac93f770e083f4cf1ba79fb67c9f885ebf74fa44fadab4269cbf20"
+        }
+      ]
+    },
+    {
+      "path": "verification/audit/L7Reference.lean",
+      "bytes": 12925,
+      "sha256": "ff01528ef2ab80872069bfab2a84e803d422fe77e26d7a9168abffc161fae20b",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/audit/L6Reference.lean",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "17b56a13e4d020e5dfd5138c191bbed0ee9c92d71a0e0b82b1e7d19158933854"
+        }
+      ]
+    },
+    {
+      "path": "verification/build.py",
+      "bytes": 4811,
+      "sha256": "7efecd82ac88e04afbba0860ee4284d28d5ff7af0e79c72621ceaad9b53bcc0f",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "verification/build.sh",
+      "bytes": 3567,
+      "sha256": "5b4a6a3cd1a9e86a61fea2df565df8dbab3ddc0ac30fd6704ccb5ba18eb22297",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/build.sh",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "1845dfd1db03663200bac57beae7a46b0cfff7a5aa34f0433aa07cfb74d595db"
+        }
+      ]
+    },
+    {
+      "path": "verification/declaration_order.py",
+      "bytes": 3172,
+      "sha256": "96e5321c3a57bc449aff9b3130db73937f8a24c51ce3bbb6f112d35710360bc5",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/declaration_order.py",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "96e5321c3a57bc449aff9b3130db73937f8a24c51ce3bbb6f112d35710360bc5"
+        }
+      ]
+    },
+    {
+      "path": "verification/kernel.py",
+      "bytes": 24411,
+      "sha256": "321e70100b14fb34ed63815c86037c1ff7d7b589997e0b81cbf1c579bd70f713",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/audit/kernel.py",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "3717c0f8b0d5adfc29fef7dcc745dad8b029f3228c964f3615857b901e2323f7"
+        }
+      ]
+    },
+    {
+      "path": "verification/kernel.sh",
+      "bytes": 266,
+      "sha256": "46231981a086c18b50373955c34f8b005aee94d699143191ded16c44dcc8881a",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/kernel.sh",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "9373ee718be2c5911bec00a9499458a9d12bb0d09719aee2bd8d15d0a0372600"
+        }
+      ]
+    },
+    {
+      "path": "verification/l6_constructor_export.py",
+      "bytes": 3368,
+      "sha256": "cb01a96a8e8197c223ce2ab2bb312c9562c1cfefbd58c37889c8a53004bca244",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/l6_constructor_export.py",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "cb01a96a8e8197c223ce2ab2bb312c9562c1cfefbd58c37889c8a53004bca244"
+        }
+      ]
+    },
+    {
+      "path": "verification/l6_export_audit.py",
+      "bytes": 4665,
+      "sha256": "13370fcbad1c9027850d2ac5d49ef8c6301ff2859cb7df7ecf759da7d820e3b0",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/l6_export_audit.py",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "f8ca6b98f31be7381efedaf5bf52ae543d5bb1da3dd7074e0ab69c9fb0475092"
+        }
+      ]
+    },
+    {
+      "path": "verification/l6_string_equivalence.py",
+      "bytes": 4295,
+      "sha256": "dfdc599f6867bf30be86ab55208040722e448c3b06c4f9ea58ab25ae060f1cb0",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/l6_string_equivalence.py",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "dfdc599f6867bf30be86ab55208040722e448c3b06c4f9ea58ab25ae060f1cb0"
+        }
+      ]
+    },
+    {
+      "path": "verification/reach.py",
+      "bytes": 3466,
+      "sha256": "5d70b89591afa71ba66b49bd424db4a5e9a97c59de185a663336200bf0175cd9",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "verification/setup-kernels.sh",
+      "bytes": 2569,
+      "sha256": "a4351df200dcd1512ca536714e971c5a3fd215c198ecf4833880827e0e003bf9",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/setup-kernels.sh",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "134a87fb1f3398f9dc40e703c33162b8f939c2dd47929a6a3e459721134efea5"
+        }
+      ]
+    },
+    {
+      "path": "verification/small_compare.py",
+      "bytes": 576,
+      "sha256": "f9a8f5a6ef6824f390d5ba0a737bd11b97fd019cc8d9464dfb167059adb14d9f",
+      "rights": "Apache-2.0"
+    },
+    {
+      "path": "verification/source_order.py",
+      "bytes": 1586,
+      "sha256": "51d336385eeb438eb880778a6e9786b18b0fdc91733147f1c239b40f1a042f25",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/source_order.py",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "3ab8607f53b5c00f013321c1547817f46e8849adfa100e194e68f584d342f413"
+        }
+      ]
+    },
+    {
+      "path": "verification/statements.py",
+      "bytes": 8975,
+      "sha256": "244d087f28c2d6a2a17d7a5f665cf3a6f2af7806bd401ffff6a8e1d5413df55b",
+      "rights": "Apache-2.0",
+      "public_sources": [
+        {
+          "public_path": "f34/verification/statements.py",
+          "revision": "e816e8524c82c0dca44da9975ef373a065a1611a",
+          "sha256": "244d087f28c2d6a2a17d7a5f665cf3a6f2af7806bd401ffff6a8e1d5413df55b"
+        }
+      ]
+    }
+  ]
+}

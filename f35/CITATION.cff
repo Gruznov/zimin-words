@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+title: "A Lean proof of the five-letter Zimin threshold f(3,5) = 10631"
+authors:
+  - family-names: Gruznov
+    given-names: Mikhail
+version: "1.0"
+message: "Cite this proof package by author, title and version."
+url: "https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0"
+repository-code: "https://github.com/Gruznov/zimin-words"
+abstract: "A Lean 4 proof that 10631 is the least length at which every word over a fixed five-letter alphabet contains a nonerasing image of the third Zimin pattern as a contiguous factor. The package includes a length-10630 avoiding word, the universal upper-bound proof and scripts for separate kernel and statement verification."
+keywords:
+  - combinatorics on words
+  - Zimin patterns
+  - pattern avoidance
+  - computer-assisted proof
+  - Lean 4

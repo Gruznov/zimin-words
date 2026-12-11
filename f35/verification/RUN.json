@@ -1,0 +1,222 @@
+{
+  "build": {
+    "audited_declarations": 23,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "entry_point_test": "tests/Entry.lean",
+    "imports": 2126,
+    "objects": 82,
+    "positive_entry_point_tests": 10,
+    "positive_example_declarations": 166,
+    "project_modules": 79,
+    "public_dependency_cache_files": 775,
+    "rejected_claims": {
+      "LowFour": 1,
+      "OneDirection": 1,
+      "Pair219": 1,
+      "WrongLength": 1
+    },
+    "root": "ZiminF35.Exact",
+    "stack_bytes": 268435456,
+    "witness": {
+      "first": "d",
+      "last": "e",
+      "length": 10630,
+      "sha256": "2744a8a3179a6fa6f439ebf6cee2243eea0867ec3eee43b6d3bde2963769dd44"
+    }
+  },
+  "controls_lean_source": {
+    "LowFour": "one unit of forward loss permits three in reverse",
+    "OneDirection": "one reading can pay 112",
+    "Pair219": "the pair can reach 220",
+    "WrongLength": "the witness has length 10630"
+  },
+  "execution_input_manifest_sha256": "de2dad217086178192115603586d4dd564aaae1935e6335b3e0c7f70397c6083",
+  "input_archive_sha256": "6a8e4c824a0011fe943a0aa513d96275cd7ee5c6733bddde1252d02098c59d7e",
+  "kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checked_sha256": "fdd8a4b9539a2d761cdab94023ea9914ff3286fb3c3443af3b640fdba0cecf30",
+    "commands": 53,
+    "compared_declarations": 629,
+    "controls": {
+      "cases": {
+        "bad-proof": "kernel rejected altered proof body",
+        "changed-definition": "Changed declaration Small.Project",
+        "changed-type": "Actual theorem type differs: Small.pick",
+        "good": "kernel and comparison PASS",
+        "leak": "Unexpected axioms"
+      },
+      "strings": "raw rejection; explicit and converted success; character mutation rejected",
+      "verdict": "PASS"
+    },
+    "declarations": 8052,
+    "expected_rejections": [
+      "control-bad-proof",
+      "control-leak",
+      "meaning-control-leak",
+      "meaning-control-changed-definition",
+      "meaning-control-changed-type",
+      "string-kernel-literal",
+      "raw-full-incompatibility",
+      "wrong-upper-type",
+      "wrong-witness"
+    ],
+    "fresh": {
+      "returncode": 0,
+      "stdout_sha256": "3997e9cfbe1cee8e864d71f975df91dddeb30acc7561fe10493679bea8da529a",
+      "user_s_system_s_maxrss_kib": "453.71 2.08 3131976",
+      "wall_seconds": 489.132
+    },
+    "groups": 7472,
+    "project_definitions": 17,
+    "raw_sha256": "b861a302b59b3437e8713ca6c1e4c86f22a1d35d7b4a353041bb33a2b2a77ac7",
+    "required_proof_bodies": [
+      "ZiminF35.L2.cover_four",
+      "ZiminF35.L2.cover_zero",
+      "ZiminF35.L4.source_upper",
+      "ZiminF35.L5.transfer",
+      "ZiminF35.L5.zero_forward",
+      "ZiminF35.L5.zero_reverse",
+      "ZiminF35.L6.low_forward",
+      "ZiminF35.L6.pair_loss",
+      "ZiminF35.L6.pair_pay",
+      "ZiminF35.L6.reindex_orders",
+      "ZiminF35.L6.row_three_pair",
+      "ZiminF35.L6.twice_length",
+      "ZiminF35.f_3_5",
+      "ZiminF35.f_3_5_morphic",
+      "ZiminF35.free_of_covered",
+      "ZiminF35.free_prefix",
+      "ZiminF35.lower_bound",
+      "ZiminF35.morphicUnavoidableAt_iff",
+      "ZiminF35.unavoidableAt_iff",
+      "ZiminF35.upper_bound",
+      "ZiminF35.witness_checked",
+      "ZiminF35.witness_free"
+    ],
+    "roots": {
+      "ZiminF35.f_3_5": "7557b9b3bbdabd63aa75aee788a25cf2a0b2ea6be49243e719ee221255c6e118",
+      "ZiminF35.f_3_5_morphic": "591f80c745e1f8ecdb8a7d287effa3b6b494815ba7702ea75acea40282a3d03a",
+      "ZiminF35.free_prefix": "2b3e41d1bd42c6b082ff73fbdc0021a1e078220c606c91f04fff3e3b159fc108",
+      "ZiminF35.lower_bound": "a0b57777db43fcec4e86bd069e6dc530bf1970c0a022e0c082980c01ff1af10c",
+      "ZiminF35.lower_bound_morphic": "bf9e6bb08bf5309bec89c74c72703abd7a096739b678b230beb34a42177806bd",
+      "ZiminF35.morphicUnavoidableAt_iff": "0c82bb14cfe216d4cda7e81485a46320b5a5996865d565e1dbcb1a42830a16fd",
+      "ZiminF35.unavoidableAt_iff": "4a4be5acb79ab91414d078a0e48d5be545e513dd0976e9bde9f592ff1a48ee99",
+      "ZiminF35.unavoidableAt_iff_morphic": "52aa8c0efc762386e83e5e41f40019040ffdf01e978d92bbffee738130ec3cb7",
+      "ZiminF35.upper_bound": "8408c00c6cda20027c78e33802c7e364b56b129942b01120ceb55312c8b3ad55",
+      "ZiminF35.witness_free": "1c93b3f0c1046e0db8ab04abb887c5c80554cbcdbee4a1f5d5b3e2a572f3777a",
+      "ZiminF35.witness_length": "e69e5fec4743df57bf11c8f9bb53220ba9ab98df2ebc1b688db6acab241b3ba4",
+      "ZiminF35.witness_spelling": "3e6c77e301705a796872d48aab9d81d09ca7a6f56effbd0b8cde8be57bd244c1"
+    },
+    "string_conversion": {
+      "constructors": {
+        "declaration_groups": 7472,
+        "literals": 0,
+        "stream_digest": "750f4a7989a5c1c5b202ca9720a66b581b0e7f12193ab373c281ba3f7e8bb7c7"
+      },
+      "original": {
+        "declaration_groups": 7472,
+        "literals": 35,
+        "stream_digest": "750f4a7989a5c1c5b202ca9720a66b581b0e7f12193ab373c281ba3f7e8bb7c7"
+      },
+      "verdict": "PASS"
+    },
+    "tools": {
+      "binaries": {
+        "checker": {
+          "path": "lean4checker/.lake/build/bin/lean4checker",
+          "sha256": "4265f596843b1f2e9cce8bcd0a3d2015f1f6dbe4ef578b40fc6489317e2eabf9"
+        },
+        "exporter": {
+          "path": "lean4export/.lake/build/bin/lean4export",
+          "sha256": "54cb92b81c853b1c59a78483dc3534b9b977df7041536242e498d5cf08b22176"
+        },
+        "nanoda": {
+          "path": "target/release/nanoda_bin",
+          "sha256": "862510fd9896fb446a3d373e5435da319b22f6eefad2594bdc5775fd91959272"
+        }
+      },
+      "cargo": "cargo 1.94.0 (85eff7c80 2026-01-15)",
+      "lean": {
+        "sha256": "92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023",
+        "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)"
+      },
+      "revisions": {
+        "lean4checker": "e11f65c651edd58d68ba260015d2bfde5102cd7f",
+        "lean4export": "bae5a4a9c1cddec1fd97a82907cb5be9da884b2d",
+        "nanoda_lib": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929"
+      },
+      "rust": "rustc 1.94.0 (4a4ef493e 2026-03-02)\nbinary: rustc\ncommit-hash: 4a4ef493e3a1488c6e321570238084b38948f6db\ncommit-date: 2026-03-02\nhost: x86_64-unknown-linux-gnu\nrelease: 1.94.0\nLLVM version: 21.1.8",
+      "schema_version": 1
+    },
+    "verdict": "PASS"
+  },
+  "proof_file_manifest_sha256": "41ce29e517e99bc9b807d4f2027e3ec1204913df701d1f8812a569f592647a6e",
+  "resource_scope": "Fresh Linux job. CPU is the child usage delta, tree RSS is sampled, disk covers the extraction, toolchain and staging directory. Rustup and public download caches outside that directory are excluded.",
+  "resources": [
+    {
+      "cpu_s": 5.672,
+      "exit_code": 0,
+      "initial_rusage_children": [
+        0.0,
+        0.0
+      ],
+      "max_checker_processes": 1,
+      "name": "toolchain",
+      "peak_disk_bytes": 1686888448,
+      "peak_rss_bytes": 30613504,
+      "stopped": null,
+      "wall_s": 7.726
+    },
+    {
+      "cpu_s": 537.985,
+      "exit_code": 0,
+      "initial_rusage_children": [
+        0.0,
+        0.0
+      ],
+      "max_checker_processes": 1,
+      "name": "build",
+      "peak_disk_bytes": 2553716736,
+      "peak_rss_bytes": 3232747520,
+      "stopped": null,
+      "wall_s": 588.91
+    },
+    {
+      "cpu_s": 58.652,
+      "exit_code": 0,
+      "initial_rusage_children": [
+        0.0,
+        0.0
+      ],
+      "max_checker_processes": 1,
+      "name": "setup-kernels",
+      "peak_disk_bytes": 2936135680,
+      "peak_rss_bytes": 1074696192,
+      "stopped": null,
+      "wall_s": 64.596
+    },
+    {
+      "cpu_s": 607.376,
+      "exit_code": 0,
+      "initial_rusage_children": [
+        0.0,
+        0.0
+      ],
+      "max_checker_processes": 1,
+      "name": "kernel",
+      "peak_disk_bytes": 3081515008,
+      "peak_rss_bytes": 3227463680,
+      "stopped": null,
+      "wall_s": 652.05
+    }
+  ],
+  "status": "PASS"
+}
