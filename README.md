@@ -21,6 +21,7 @@ For positive integers $n$ and $q$, we write $f(n,q)$ for the least integer $N$ s
 | $f(3,3)=151$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/lean/ZiminF33/Exact.lean); [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/README.md) | In preparation | [f33-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) |
 | $f(3,4)=1099$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/lean/ZiminF34/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/README.md) | In preparation | [f34-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f34-v1.0) |
 | $f(3,5)=10631$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/lean/ZiminF35/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/README.md) | In preparation | [f35-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0) |
+| $f(3,6)=125275$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/lean/ZiminF36/Exact.lean) · [verification report](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/README.md) | — | [f36-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f36-v1.0) |
 
 ## Binary words avoiding the fourth Zimin pattern
 
@@ -57,6 +58,14 @@ On a fixed five-letter alphabet, every word of length at least 10631 contains a 
 The upper bound compares an arbitrary avoiding word with its reverse. Matching each rank-three order with its reverse bounds their combined payment by 220. Summing over the 30 orders yields the joint budget of 6600 and the length bound of 10630. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/lean/ZiminF35/Exact.lean)
 
 The proof package includes the literal witness, the full formal proof and scripts for fresh Lean replay, independent Rust kernel checking and comparison with an isolated statement reference. The accompanying paper is in preparation. [Release](https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0) · [Verification results](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/RESULTS.md)
+
+## The exact six-letter threshold for the third Zimin pattern
+
+On a fixed six-letter alphabet, every word of length at least 125275 contains a contiguous nonerasing instance of $Z_3$. An explicit word of length 125274 and its prefixes avoid the pattern at every smaller length.
+
+The proof bounds the sum of the rank-four payments for an avoiding word and its reverse by 78336. Combining the two length balances gives $2|w| \le 250548$. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/lean/ZiminF36/Exact.lean)
+
+The proof package includes the literal witness and scripts for fresh Lean replay, independent Rust kernel checks and comparison with an isolated statement reference. [Release](https://github.com/Gruznov/zimin-words/releases/tag/f36-v1.0) · [Verification report](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/RESULTS.md)
 
 ## Citation and licences
 

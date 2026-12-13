@@ -1,0 +1,221 @@
+{
+  "system": "macOS",
+  "python": "3.11",
+  "scope": "Local source checks and previously saved export inputs",
+  "clean_linux": "uncached installation not exercised",
+  "cached_linux": "PASS",
+  "execution_inputs_sha256": "6c42cf4dbc51328174ea0d4c6585f41a2898e5fcdddeb9c66db05983a9ae0a35",
+  "expected_failures": "Commands with reject in the name must exit 1 with the expected diagnostic",
+  "commands": [
+    {
+      "command": "literal",
+      "exit": 0,
+      "wall_s": 0.039,
+      "cpu_s": 0.036
+    },
+    {
+      "command": "literal-negative",
+      "exit": 0,
+      "wall_s": 0.029,
+      "cpu_s": 0.027
+    },
+    {
+      "command": "anchors",
+      "exit": 0,
+      "wall_s": 0.455,
+      "cpu_s": 0.452
+    },
+    {
+      "command": "ranges",
+      "exit": 0,
+      "wall_s": 0.028,
+      "cpu_s": 0.025
+    },
+    {
+      "command": "audit-generation",
+      "exit": 0,
+      "wall_s": 0.021,
+      "cpu_s": 0.019
+    },
+    {
+      "command": "constructor",
+      "exit": 0,
+      "wall_s": 5.324,
+      "cpu_s": 5.064
+    },
+    {
+      "command": "structural",
+      "exit": 0,
+      "wall_s": 8.127,
+      "cpu_s": 8.109
+    },
+    {
+      "command": "direct",
+      "exit": 0,
+      "wall_s": 7.601,
+      "cpu_s": 7.523
+    },
+    {
+      "command": "raw-kernel_meaning",
+      "exit": 0,
+      "wall_s": 4.689,
+      "cpu_s": 4.676
+    },
+    {
+      "command": "raw-completeness",
+      "exit": 0,
+      "wall_s": 1.416,
+      "cpu_s": 1.407
+    },
+    {
+      "command": "raw-proof_paths",
+      "exit": 0,
+      "wall_s": 5.209,
+      "cpu_s": 5.202
+    },
+    {
+      "command": "raw-recover",
+      "exit": 0,
+      "wall_s": 2.232,
+      "cpu_s": 2.222
+    },
+    {
+      "command": "raw-letter",
+      "exit": 0,
+      "wall_s": 0.649,
+      "cpu_s": 0.585
+    },
+    {
+      "command": "raw-reject-letter",
+      "exit": 1,
+      "wall_s": 2.182,
+      "cpu_s": 2.178
+    },
+    {
+      "command": "raw-swap",
+      "exit": 0,
+      "wall_s": 0.757,
+      "cpu_s": 0.712
+    },
+    {
+      "command": "raw-reject-swap",
+      "exit": 1,
+      "wall_s": 2.383,
+      "cpu_s": 2.271
+    },
+    {
+      "command": "checked-kernel_meaning",
+      "exit": 0,
+      "wall_s": 4.634,
+      "cpu_s": 4.599
+    },
+    {
+      "command": "checked-completeness",
+      "exit": 0,
+      "wall_s": 1.389,
+      "cpu_s": 1.384
+    },
+    {
+      "command": "checked-proof_paths",
+      "exit": 0,
+      "wall_s": 5.309,
+      "cpu_s": 5.286
+    },
+    {
+      "command": "checked-recover",
+      "exit": 0,
+      "wall_s": 2.14,
+      "cpu_s": 2.125
+    },
+    {
+      "command": "checked-letter",
+      "exit": 0,
+      "wall_s": 0.615,
+      "cpu_s": 0.537
+    },
+    {
+      "command": "checked-reject-letter",
+      "exit": 1,
+      "wall_s": 2.279,
+      "cpu_s": 2.255
+    },
+    {
+      "command": "checked-swap",
+      "exit": 0,
+      "wall_s": 0.88,
+      "cpu_s": 0.787
+    },
+    {
+      "command": "checked-reject-swap",
+      "exit": 1,
+      "wall_s": 2.309,
+      "cpu_s": 2.3
+    },
+    {
+      "command": "drop",
+      "exit": 0,
+      "wall_s": 1.625,
+      "cpu_s": 1.535
+    },
+    {
+      "command": "reject-drop",
+      "exit": 1,
+      "wall_s": 1.539,
+      "cpu_s": 1.526
+    }
+  ],
+  "linux_verification": {
+    "system": "Linux x86_64",
+    "lean": "4.19.0",
+    "inputs_sha256": "6c42cf4dbc51328174ea0d4c6585f41a2898e5fcdddeb9c66db05983a9ae0a35",
+    "clean_project_objects": 111,
+    "imports": 2268,
+    "theorem_roots": 12,
+    "ranges": 245,
+    "checker": {
+      "cpu_s": 1477.421,
+      "wall_s": 1574.205
+    },
+    "declarations": 9824,
+    "groups": 9241,
+    "rejections": 24,
+    "tools": {
+      "lean4checker": "e11f65c651edd58d68ba260015d2bfde5102cd7f",
+      "lean4export": "bae5a4a9c1cddec1fd97a82907cb5be9da884b2d",
+      "nanoda_lib": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929"
+    },
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "witness_sha256": "e74942878b29af941a9a11207e5fe881d501c459a4e7031151e2c43f32fcadb1",
+    "raw": {
+      "sha256": "20629c43999a33b339cf8558fc3c553545d4c764f9db71bfc5e3a2ffc32ea3aa",
+      "bytes": 48806845,
+      "nanoda": {
+        "cpu_s": 645.933,
+        "wall_s": 709.963
+      }
+    },
+    "checked": {
+      "sha256": "f19202f2f1ad069c95f36d48f0941a171013e976cc59e57008518b78a563c514",
+      "bytes": 48823938,
+      "nanoda": {
+        "cpu_s": 642.614,
+        "wall_s": 708.756
+      }
+    },
+    "input_archive_sha256": "8dd849d3dfe6d955f3bea7c0a7a8e6e5b515cfa520cf8a74e76037c9b288ad83",
+    "execution_inputs": 183,
+    "project_theorems": 3418,
+    "exported_theorem_roots": 45,
+    "lean_negative_tests": 12,
+    "successful_run": {
+      "wall_s": 5136.3567,
+      "service_cpu_s": 5123.874338,
+      "rss_tree_peak_bytes": 2727424000,
+      "waited_cpu_s": 4950.916253
+    }
+  }
+}
