@@ -1,0 +1,18 @@
+{
+  "BaseWidthB.lean": "Uses width b instead of c for the base payment.",
+  "ClippedLiteral.lean": "Assumes that reversing the word exactly reverses the end fragments left by a cut through a run of length three.",
+  "ClosingIndex.lean": "Shifts the index of the closing run by one.",
+  "CopyTail.lean": "Copies the length of the forward entry tail to the reverse reading.",
+  "DistinctPhases.lean": "Sums U over distinct marks instead of all returns.",
+  "DoubleForward.lean": "Doubles the forward payment instead of adding the payments in both directions.",
+  "FirstRight.lean": "Computes the reverse entry bonus using d from the first mark instead of the last.",
+  "ForcedEquality.lean": "Assumes equality in the paired payment bound when both entries are incomplete.",
+  "LabelsOnly.lean": "Reverses each mark but leaves the marks in their original order.",
+  "LaterBonus.lean": "Pays the entry bonus again on the second return.",
+  "MergeIntervals.lean": "Merges two separate rank-five chains in the same piece.",
+  "OmitBoundary.lean": "Drops the end term for a chain with a single return.",
+  "OrderOnly.lean": "Reverses the order of the marks but leaves each mark unchanged.",
+  "SameBonus.lean": "Equates the two entry bonuses even though the full entries have different costs.",
+  "SamePiece.lean": "Keeps the piece index unchanged when reversing a word with a cut.",
+  "StrictBoundary.lean": "Replaces the bound of 24 on the end term with a strict inequality."
+}

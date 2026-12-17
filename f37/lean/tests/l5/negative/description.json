@@ -1,0 +1,16 @@
+{
+  "EntryMustRepeat.lean": "Mistakes a repeat of a later mark for a repeat of the first mark.",
+  "EntryPaysAlpha.lean": "Pays α for the first rank-one return instead of the full payment of 11.",
+  "IndividualBeta.lean": "Applies the Σβ bound for an entire chain to each mark separately.",
+  "LocalStart.lean": "Uses local starting positions after a cut instead of global positions.",
+  "MergeChains.lean": "Merges two rank-one chains across a rank-two return.",
+  "OmitFirstDouble.lean": "Omits the first mark from the sum of α over doubled marks.",
+  "OnlyOneDoubled.lean": "Assumes that only one mark in a chain can occur twice.",
+  "RankFiveBudget.lean": "Uses Σβ to bound a rank-five chain whose payment is 13 even though Σβ is only 12.",
+  "RankSixBudget.lean": "Uses Σβ to bound a rank-six chain whose payment is 8 even though Σβ is only 7.",
+  "RankThreeOldMaximum.lean": "Uses the six-letter maximum of 3 instead of the full rank-three payment of 5.",
+  "RankTwoOldMaximum.lean": "Uses the six-letter maximum of 6 instead of the full rank-two payment of 8.",
+  "ReturnsAreDistinct.lean": "Counts ten returns as ten distinct marks, although there are only five distinct marks.",
+  "SecondStrict.lean": "Requires the nonnegative remainder in the second phase to be strictly positive.",
+  "ThirdStrict.lean": "Requires the nonnegative remainder in the third phase to be strictly positive."
+}

@@ -1,0 +1,14 @@
+{
+  "Above.lean": "Claims that an avoiding word exists at the threshold under the recursive definition.",
+  "AboveMorphic.lean": "Claims that an avoiding word exists at the threshold under the morphic definition.",
+  "Below.lean": "Claims unavoidability at the witness length under the recursive definition.",
+  "BelowMorphic.lean": "Claims unavoidability at the witness length under the morphic definition.",
+  "EraseC.lean": "Allows two touching copies of aba by taking the image of C to be empty.",
+  "ExtraHypothesis.lean": "Uses a conditional theorem without proving its premise.",
+  "LeastHigh.lean": "Sets the least unavoidable length one too high under the recursive definition.",
+  "LeastHighMorphic.lean": "Sets the least unavoidable length one too high under the morphic definition.",
+  "LeastLow.lean": "Sets the least unavoidable length one too low under the recursive definition.",
+  "LeastLowMorphic.lean": "Sets the least unavoidable length one too low under the morphic definition.",
+  "LostLetter.lean": "Understates the length of the literal by one letter.",
+  "UpperStrict.lean": "Applies a strict upper bound to the witness itself."
+}

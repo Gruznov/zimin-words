@@ -1,0 +1,18 @@
+{
+  "BitOrder.lean": "Treats the first bit as the least significant bit.",
+  "DoubleFirst.lean": "Assumes that the first mark must repeat whenever a later mark repeats.",
+  "FinalRounding.lean": "Rounds half the even sum of the two length balances down by one.",
+  "Fourteen.lean": "Infers from N = 14 and F = 7 alone that every mark occurs twice, without assuming avoidance.",
+  "MiddleWeight.lean": "Doubles the adjacent width b instead of the central width c.",
+  "OmitWrongCoordinate.lean": "Starts the projection with the coordinate that should be omitted.",
+  "OneSided.lean": "Applies the one-sided budget for lower ranks to rank five.",
+  "OrderFactor.lean": "Counts cyclic orders instead of ordered six-tuples.",
+  "PerReturn.lean": "Pays the premium once per return instead of once per distinct mark.",
+  "ReflectPremium.lean": "Assumes that a mark and its reversal have the same premium.",
+  "ReverseAfterCut.lean": "Assumes that reversing a piece after a cut through a run of length three preserves the sum of the budgets.",
+  "ShortTable.lean": "Omits the last row when summing the table.",
+  "SingleHalf.lean": "Halves the end weight of the only mark.",
+  "StrictChain.lean": "Makes the paired bound strict for a chain with six doubled marks.",
+  "StrictCyclic.lean": "Makes the bound strict for the adjacent pair spanning the end and the start of the cycle.",
+  "UniformThree.lean": "Substitutes a uniform premium of 3 for the exact table."
+}

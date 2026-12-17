@@ -15,13 +15,16 @@ For positive integers $n$ and $q$, we write $f(n,q)$ for the least integer $N$ s
 
 ## Released results
 
-| Exact value | Formal proof | Reproducible checks | Paper | Release |
+| Exact value | Formal proof | Reproducible checks | Preprint / Paper | Release |
 |---|---|---|---|---|
 | $f(4,2)=18615$ | [Lean 4](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/Zimin/Main.lean) · [independent kernel check](https://github.com/Gruznov/zimin-f42/blob/v2.5/lean/INDEPENDENT_CHECK.md) | [Verification kit](https://github.com/Gruznov/zimin-f42/blob/v2.5/kit/README.md) | [arXiv:2612.15624](https://arxiv.org/abs/2612.15624) · [PDF](https://arxiv.org/pdf/2612.15624) | [v2.5](https://github.com/Gruznov/zimin-f42/releases/tag/v2.5) |
-| $f(3,3)=151$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/lean/ZiminF33/Exact.lean); [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/README.md) | In preparation | [f33-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) |
-| $f(3,4)=1099$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/lean/ZiminF34/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/README.md) | In preparation | [f34-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f34-v1.0) |
-| $f(3,5)=10631$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/lean/ZiminF35/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/README.md) | In preparation | [f35-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0) |
-| $f(3,6)=125275$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/lean/ZiminF36/Exact.lean) · [verification report](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/README.md) | — | [f36-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f36-v1.0) |
+| $f(3,3)=151$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/lean/ZiminF33/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/README.md) | — | [f33-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) |
+| $f(3,4)=1099$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/lean/ZiminF34/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/README.md) | — | [f34-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f34-v1.0) |
+| $f(3,5)=10631$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/lean/ZiminF35/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/README.md) | — | [f35-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0) |
+| $f(3,6)=125275$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/lean/ZiminF36/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/README.md) | — | [f36-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f36-v1.0) |
+| $f(3,7)=1735693$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/lean/ZiminF37/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/verification/README.md) | — | [f37-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f37-v1.0) |
+
+The formal proofs of the exact thresholds for the third Zimin pattern are released independently of the preparation and publication of the corresponding research papers.
 
 ## Binary words avoiding the fourth Zimin pattern
 
@@ -41,15 +44,13 @@ Every word of length 151 over a fixed three-letter alphabet contains an instance
 
 The [released proof package](https://github.com/Gruznov/zimin-words/releases/tag/f33-v1.0) contains the Lean formalization, the avoiding word, the upper-bound certificate and the tools needed to reproduce the checks. The formal theorem was checked by Lean and independently by the Rust kernel nanoda. See the [proof guide](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/PROOF.md) and [verification results](https://github.com/Gruznov/zimin-words/blob/f33-v1.0/f33/verification/RESULTS.md).
 
-The proof package is released separately from the planned paper on exact thresholds for the third Zimin pattern.
-
 ## The exact four-letter threshold for the third Zimin pattern
 
 Every word of length 1099 over a fixed four-letter alphabet has a contiguous factor that is a nonerasing instance of the third Zimin pattern. An explicit word of length 1098 avoids the pattern. Thus $f(3,4)=1099$.
 
 The upper-bound proof starts with a length bound of 1108. It represents the possible attachments at the ends of chains by edges in two copies of the complete graph $K_4$. The resulting count reduces the bound by ten, to 1098, exactly the length of the witness. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/lean/ZiminF34/Exact.lean)
 
-The [proof package](https://github.com/Gruznov/zimin-words/releases/tag/f34-v1.0) includes the witness and the scripts for fresh Lean replay and independent verification by the Rust kernel nanoda. The accompanying paper is in preparation. [Verification results](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/RESULTS.md)
+The [proof package](https://github.com/Gruznov/zimin-words/releases/tag/f34-v1.0) includes the witness and the scripts for fresh Lean replay and independent verification by the Rust kernel nanoda. [Verification results](https://github.com/Gruznov/zimin-words/blob/f34-v1.0/f34/verification/RESULTS.md)
 
 ## The exact five-letter threshold for the third Zimin pattern
 
@@ -57,7 +58,7 @@ On a fixed five-letter alphabet, every word of length at least 10631 contains a 
 
 The upper bound compares an arbitrary avoiding word with its reverse. Matching each rank-three order with its reverse bounds their combined payment by 220. Summing over the 30 orders yields the joint budget of 6600 and the length bound of 10630. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/lean/ZiminF35/Exact.lean)
 
-The proof package includes the literal witness, the full formal proof and scripts for fresh Lean replay, independent Rust kernel checking and comparison with an isolated statement reference. The accompanying paper is in preparation. [Release](https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0) · [Verification results](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/RESULTS.md)
+The proof package includes the literal witness, the full formal proof and scripts for fresh Lean replay, independent Rust kernel checking and comparison with an isolated statement reference. [Release](https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0) · [Verification results](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/RESULTS.md)
 
 ## The exact six-letter threshold for the third Zimin pattern
 
@@ -66,6 +67,14 @@ On a fixed six-letter alphabet, every word of length at least 125275 contains a 
 The proof bounds the sum of the rank-four payments for an avoiding word and its reverse by 78336. Combining the two length balances gives $2|w| \le 250548$. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/lean/ZiminF36/Exact.lean)
 
 The proof package includes the literal witness and scripts for fresh Lean replay, independent Rust kernel checks and comparison with an isolated statement reference. [Release](https://github.com/Gruznov/zimin-words/releases/tag/f36-v1.0) · [Verification report](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/RESULTS.md)
+
+## The exact seven-letter threshold for the third Zimin pattern
+
+On a fixed seven-letter alphabet, every word of length at least 1735693 contains a contiguous factor $ABACABA$ for some nonempty words $A,B,C$. The [witness of length 1735692](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/witness.txt) and all its prefixes avoid the pattern.
+
+The proof pairs an avoiding word with its reverse. A 26-letter example shows why the rank-five estimate needs different allowances for different patterns of run lengths. A table of 32 values bounds the combined rank-five contribution by 1068480, giving $2|w| \le 3471384$. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/lean/ZiminF37/Exact.lean)
+
+The proof package includes verification programs for the witness, the upper bound, fresh Lean replay and two checks with the independent Rust kernel nanoda. [Release](https://github.com/Gruznov/zimin-words/releases/tag/f37-v1.0) · [Verification report](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/verification/RESULTS.md)
 
 ## Citation and licences
 

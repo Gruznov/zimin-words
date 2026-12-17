@@ -1,0 +1,12 @@
+{
+  "MorePhases.lean": "Requires at least r + 2 distinct marks in a chain with a repeat. The rank-one chain in ababa has only two.",
+  "RankAtMostFive.lean": "Keeps the old upper bound of five on the rank. The word abcdefga gives rank six.",
+  "RankFiveLaterSeven.lean": "Assigns a tail of length seven to a later rank-five return. The second return in gabcdefab has a tail of length six.",
+  "RankFiveTailSix.lean": "Assumes that the first rank-five return always has a tail of length six. In gabcdefa the tail has length seven.",
+  "RankFourBand.lean": "Assigns length N + 2 to a rank-four band of length N + 3.",
+  "ReturnGapRank.lean": "Places repeated charges r positions apart in the global scan instead of r + 1.",
+  "RunAtMostFive.lean": "Limits runs to five letters. The avoiding word aaaaaa has a run of length six.",
+  "SevenPieces.lean": "Allows at most seven pieces. Seven runs of length three yield eight pieces.",
+  "TouchOnly.lean": "Rules out a one-letter overlap. The two copies of aba in ababa start two positions apart.",
+  "WithoutFree.lean": "Drops the avoidance hypothesis. The word aaaaaaa violates the bound on run length."
+}

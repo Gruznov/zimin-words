@@ -1,0 +1,15 @@
+{
+  "EmptyLossZero.lean": "Sets H(∅) to zero instead of 126.",
+  "ExtensionLossZero.lean": "Sets the loss from extending a to ab to zero instead of one.",
+  "PotentialLowBranch.lean": "Extends the lower branch to k = 5, giving 5 instead of 6 for abcde.",
+  "RankFiveAlwaysC.lean": "Omits the entry bonus b for gabccdefa at k = 7.",
+  "RankFiveLaterBonus.lean": "Pays the entry bonus again on the second return in gabccdefab, giving 5 instead of 4.",
+  "RankFourAlwaysBC.lean": "Uses b + c instead of c for abccdea at k = 5.",
+  "RankFourAlwaysC.lean": "Uses c instead of b + c for fabccdea at k = 6.",
+  "RankFourOldCeiling.lean": "Uses b + c instead of a + b + c for gfabccdea at k = 7.",
+  "RankOneFullMaximum.lean": "Uses the maximum payment of 11 instead of the actual payment of 8 for gfedcaba at k = 7.",
+  "RankSixAlwaysOne.lean": "Sets the third internal length in abcddefga to 1 instead of 2.",
+  "RankSixReversal.lean": "Equates the forward and reverse payments for abcddefga even though c ≠ d.",
+  "RankThreeOldCeiling.lean": "Uses the six-letter payment of 3 instead of 4 for efgabcda at k = 7.",
+  "RankTwoAlwaysBeta.lean": "Uses the maximum payment of 8 instead of the actual payment of 6 for gfedabca at k = 7."
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+title: "A Lean proof of the seven-letter Zimin threshold f(3,7) = 1735693"
+authors:
+  - family-names: Gruznov
+    given-names: Mikhail
+version: "1.0"
+message: "Cite this proof package by author, title and version."
+url: "https://github.com/Gruznov/zimin-words/releases/tag/f37-v1.0"
+repository-code: "https://github.com/Gruznov/zimin-words"
+abstract: "A Lean 4 proof that 1735693 is the least length at which every word over a fixed seven-letter alphabet contains a nonerasing image of the third Zimin pattern as a contiguous factor. Includes a word of length 1735692 avoiding the pattern, the universal upper bound, and verification programs."
+keywords:
+  - combinatorics on words
+  - Zimin patterns
+  - pattern avoidance
+  - computer-assisted proof
+  - Lean 4

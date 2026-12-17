@@ -1,0 +1,68 @@
+{
+  "anchor_before_piece": 13850,
+  "crossings": 35378,
+  "git_blob": "0ce49acb67424b80219a5c8534234cdfd54be6b8",
+  "keys": 1032687,
+  "leaves": 54241,
+  "letters": 1735692,
+  "literal_sha256": "9650c842b9ebb1496e92cee8539eb9b79ef3d80a374c42084c3d537b121f1d0c",
+  "longest": 37,
+  "longest_start": 7381,
+  "max_overhang": 35,
+  "missing_from": 1735678,
+  "overhang_start": 238591,
+  "pieces": 3390,
+  "pilot_sha256": "3cac2eb2b3abe726722be45ce2e6de7728e3ccb7d01796ca0fa7a1fd98df204b",
+  "pilots": [
+    {
+      "crossings": 10,
+      "index": 0,
+      "max_overhang": 10,
+      "missing": 0,
+      "size": 512,
+      "start": 0
+    },
+    {
+      "crossings": 11,
+      "index": 1,
+      "max_overhang": 10,
+      "missing": 0,
+      "size": 512,
+      "start": 512
+    },
+    {
+      "crossings": 9,
+      "index": 14,
+      "max_overhang": 10,
+      "missing": 0,
+      "size": 512,
+      "start": 7168
+    },
+    {
+      "crossings": 12,
+      "index": 2789,
+      "max_overhang": 35,
+      "missing": 0,
+      "size": 512,
+      "start": 1427968
+    },
+    {
+      "crossings": 0,
+      "index": 3389,
+      "max_overhang": 0,
+      "missing": 14,
+      "size": 524,
+      "start": 1735168
+    }
+  ],
+  "right_end": 241927,
+  "starts": 1735678,
+  "table": {
+    "max_key_bits": 105,
+    "max_seed": 231,
+    "packed_bytes": 4302564,
+    "packed_sha256": "6519b575e889681f077c7f23b992000070dfe166d7e0fd027473c4865524d560",
+    "position_pages": 43029,
+    "seed_pages": 8192
+  }
+}
