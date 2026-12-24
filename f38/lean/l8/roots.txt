@@ -1,0 +1,14 @@
+ZiminF38.lower_bound
+ZiminF38.lower_bound_morphic
+ZiminF38.free_prefix
+ZiminF38.upper_bound
+ZiminF38.free_length_iff
+ZiminF38.longest_free
+ZiminF38.unavoidableAt_iff_morphic
+ZiminF38.L7.unavoidable
+ZiminF38.unavoidableAt_iff
+ZiminF38.morphicUnavoidableAt_iff
+ZiminF38.explicitAt_iff
+ZiminF38.f_3_8
+ZiminF38.f_3_8_morphic
+ZiminF38.f_3_8_explicit

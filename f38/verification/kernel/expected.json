@@ -1,0 +1,546 @@
+{
+  "conversion": {
+    "constructor_expressions": 1319092,
+    "literals": 38,
+    "original_expressions": 1318694
+  },
+  "equivalence": {
+    "constructors": {
+      "declaration_groups": 54871,
+      "literals": 0,
+      "stream_digest": "ea55c2e773b5b1c76b7105cec35ded490198497fed628e93f11aa560a3a013f7"
+    },
+    "original": {
+      "declaration_groups": 54871,
+      "literals": 38,
+      "stream_digest": "ea55c2e773b5b1c76b7105cec35ded490198497fed628e93f11aa560a3a013f7"
+    },
+    "verdict": "PASS"
+  },
+  "layout": "1b87d56d3088a3b82d9f10660d467812c4527afaabe4f84c9455a81a7f9d37dc",
+  "objects": {
+    "obj/Reference.olean": "8a5be3187bd158b6b93872f2eb4dc44776745d9489eaa1a8c226a82ae0f634c7",
+    "obj/ZiminF38.olean": "b9c027d301e5874fb37512e131dfad84b90e9d599a6dc8ea13d5d89c80f59ef6",
+    "obj/ZiminF38/Semantics.olean": "659fa02368a081fd43d262bf88840c172f8b08ebcb3942c42c2a9b3096705e9d",
+    "obj/ZiminF38/Words.olean": "7ac7ef9487c84c2c5885b6d8e5180d08bd2b92a47a117c8ae9006057c031c0cd",
+    "obj/l8/Replay.olean": "acb1885f0e5ec93ccd745bd5e6c1870fcea56c8897d721e5b39765279619b29a"
+  },
+  "paths": {
+    "paths": {
+      "L7.unavoidable": {
+        "guards": 0,
+        "names_sha256": "ba4fcace0addcf3532fc4294598086e243c55669c63eb5d0ffa7e0a1d3093cbd",
+        "project_names": 866,
+        "required": [
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "upper_bound"
+        ]
+      },
+      "explicitAt_iff": {
+        "guards": 3151,
+        "names_sha256": "09ac3f18c75d342cab65789ffad1393e168775a35ae64693cc8cd8fabd7af84d",
+        "project_names": 34455,
+        "required": [
+          "L2.finish",
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "contains_iff_explicit",
+          "explicitAt_iff",
+          "free_length_iff",
+          "free_prefix",
+          "lower_bound",
+          "lower_of_certificate",
+          "unavoidableAt_iff",
+          "upper_bound"
+        ]
+      },
+      "f_3_8": {
+        "guards": 3151,
+        "names_sha256": "8ae0241246b49c562280cda09144a5fc20a07c5b5d097222a6cc4eea27f0466e",
+        "project_names": 34452,
+        "required": [
+          "L2.finish",
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "free_length_iff",
+          "free_prefix",
+          "lower_bound",
+          "lower_of_certificate",
+          "unavoidableAt_iff",
+          "upper_bound"
+        ]
+      },
+      "f_3_8_explicit": {
+        "guards": 3151,
+        "names_sha256": "82f7dfd4889d95c47014f87bc811e625b2348bd1396ee480034f0a831d0dc980",
+        "project_names": 34456,
+        "required": [
+          "L2.finish",
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "contains_iff_explicit",
+          "explicitAt_iff",
+          "free_length_iff",
+          "free_prefix",
+          "lower_bound",
+          "lower_of_certificate",
+          "unavoidableAt_iff",
+          "upper_bound"
+        ]
+      },
+      "f_3_8_morphic": {
+        "guards": 3151,
+        "names_sha256": "58bb4c574b452856ff0902f8de8632fcfb2bff51ed41933f9fa3536a06aa0be8",
+        "project_names": 34466,
+        "required": [
+          "L2.finish",
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "free_length_iff",
+          "free_prefix",
+          "lower_bound",
+          "lower_of_certificate",
+          "morphicUnavoidableAt_iff",
+          "unavoidableAt_iff",
+          "unavoidableAt_iff_morphic",
+          "upper_bound"
+        ]
+      },
+      "free_length_iff": {
+        "guards": 3151,
+        "names_sha256": "3b6be80de5414cd86f2a2dff8f6ef69d1d636b895ea0d7d7e84a2d59427c1393",
+        "project_names": 34447,
+        "required": [
+          "L2.finish",
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "free_length_iff",
+          "free_prefix",
+          "lower_bound",
+          "lower_of_certificate",
+          "upper_bound"
+        ]
+      },
+      "free_prefix": {
+        "guards": 3151,
+        "names_sha256": "28edb3bc9ef8038f4ba2493fe3c2264671fc820edd5da69cd3b367b51a27b7ba",
+        "project_names": 33594,
+        "required": [
+          "L2.finish",
+          "lower_bound",
+          "lower_of_certificate"
+        ]
+      },
+      "longest_free": {
+        "guards": 3151,
+        "names_sha256": "9c1141ef717affecf999bd48d3e545228921c264d02448c7de48e9893f8a261c",
+        "project_names": 34448,
+        "required": [
+          "L2.finish",
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "free_length_iff",
+          "free_prefix",
+          "lower_bound",
+          "lower_of_certificate",
+          "upper_bound"
+        ]
+      },
+      "lower_bound": {
+        "guards": 3151,
+        "names_sha256": "f881917aa09871742b228df80308845e22c0f5bf33e272451929be1d2b2b5aa5",
+        "project_names": 33591,
+        "required": [
+          "L2.finish",
+          "lower_bound",
+          "lower_of_certificate"
+        ]
+      },
+      "lower_bound_morphic": {
+        "guards": 3151,
+        "names_sha256": "68c452975f4e59599fc506f06888308a4d66d2d850d8b55e840150cf5d165428",
+        "project_names": 33604,
+        "required": [
+          "L2.finish",
+          "free_iff_morphic",
+          "lower_bound",
+          "lower_of_certificate"
+        ]
+      },
+      "morphicUnavoidableAt_iff": {
+        "guards": 3151,
+        "names_sha256": "c96a0af86caaff147b485a483c05c53cb715a7064a21fb4010cb638a33797aee",
+        "project_names": 34465,
+        "required": [
+          "L2.finish",
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "free_length_iff",
+          "free_prefix",
+          "lower_bound",
+          "lower_of_certificate",
+          "morphicUnavoidableAt_iff",
+          "unavoidableAt_iff",
+          "unavoidableAt_iff_morphic",
+          "upper_bound"
+        ]
+      },
+      "unavoidableAt_iff": {
+        "guards": 3151,
+        "names_sha256": "1eadea8b9d908a347735d45097c11a16707dde23b3cd1700c6eda06d6b28700c",
+        "project_names": 34451,
+        "required": [
+          "L2.finish",
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "free_length_iff",
+          "free_prefix",
+          "lower_bound",
+          "lower_of_certificate",
+          "unavoidableAt_iff",
+          "upper_bound"
+        ]
+      },
+      "unavoidableAt_iff_morphic": {
+        "guards": 0,
+        "names_sha256": "8653aef7e8b1671fa7d87427962c156987fc9865cedbfe98570b4a2be8bc6684",
+        "project_names": 17,
+        "required": [
+          "instance_iff_morphic"
+        ]
+      },
+      "upper_bound": {
+        "guards": 0,
+        "names_sha256": "27ed757f90efb8d6985f947d36787cdfdbcc339e97e8cbd0902193261416e745",
+        "project_names": 864,
+        "required": [
+          "L4.H_nonneg",
+          "L5.balance_six",
+          "L5.sum_used_le",
+          "L6.six_chain",
+          "L7.balance",
+          "L7.budget_total",
+          "L7.row_6",
+          "L7.row_to_used",
+          "upper_bound"
+        ]
+      }
+    },
+    "reference": "f9014336e9d58c3f8c155787e3d9aa4b036a344f3611796b459c70af06d7669e",
+    "rejected_per_stream": [
+      "lower_bound",
+      "upper_bound",
+      "L2.g0000"
+    ],
+    "streams": [
+      "054ddfccd3061442ee08842b99d2d17f212fe9ca03c153de13741e522922cee2",
+      "ce59dde54c516790ccdecc8fe8598dd5dd301eabc7074fcd7094384e03c85033"
+    ],
+    "trees": {
+      "ZiminF38.ExplicitAt": "db61561147e2d12e27b44ee08f86f41896cd03f7a65f6a922e6c553a1d9e7df3",
+      "ZiminF38.L7.unavoidable": "b9d877103dd37ac9dfb706fd70cab29490fecaa341b22087244b4eb94e999923",
+      "ZiminF38.explicitAt_iff": "8e94a1c516a31bf51a563af6eea9a608a782fd90873a8c12f41de0e0c5461a56",
+      "ZiminF38.f_3_8": "ee8b66fc608603d5886bc2322aa6b065fd495948f0a51376177b844480ccbaee",
+      "ZiminF38.f_3_8_explicit": "bcdf84be0dbbfb4b0ea042856bc3ec33458f59a95e500ccaa90df0790c70cd5e",
+      "ZiminF38.f_3_8_morphic": "c1bbe23047d1c7027e461fcdfe50c5fc418f24440e7712302f9312a42d29fc17",
+      "ZiminF38.free_length_iff": "bac6019c720dee0f148418354395539fd5f9000dc21d21b6865c3ea54b606561",
+      "ZiminF38.free_prefix": "c7fe0b7a296124f1fbb9f8f101529910f59e487fd6f8d347e3b76974b29e640c",
+      "ZiminF38.longest_free": "be5cccdf40c34e28a4bf78e592de901a6155c4af097f4248714503d53cfc0488",
+      "ZiminF38.lower_bound": "c01a1f27724a59a3b02fd7f876e84d0554fd1616a8e62145ea8a8dbfe3d63550",
+      "ZiminF38.lower_bound_morphic": "c0b95448c322646b516f1b9f434ff86eaa6ddeca14f241d9440a55716072a27c",
+      "ZiminF38.morphicUnavoidableAt_iff": "f87b25ace610f0ee9a07b4dee875b828d01ffe9c3e6b3552f3bedf21da275c3f",
+      "ZiminF38.unavoidableAt_iff": "8d33925413ea81b5f595f1c1e7213bdd471bcf50d5d39b225801739f2bf60966",
+      "ZiminF38.unavoidableAt_iff_morphic": "6dffeb657a25c7a4d54594979d8f7f559b7c1d0707b9ee4ca85c6ac63e15fb9b",
+      "ZiminF38.upper_bound": "e4a316678caf57d8d677ecc84be8749c10a97f7166dd9c4843aae35c69c78874"
+    },
+    "typed_roots": 14,
+    "verdict": "PASS"
+  },
+  "readback": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "guards": 3151,
+    "inventory_sizes": [
+      150960,
+      55216,
+      986
+    ],
+    "layout_sha256": "1b87d56d3088a3b82d9f10660d467812c4527afaabe4f84c9455a81a7f9d37dc",
+    "packed_checks": 3151,
+    "pages": 3151,
+    "proof_chain": [
+      "ZiminF38.lower_bound",
+      "ZiminF38.L2.finish",
+      "ZiminF38.lower_of_certificate"
+    ],
+    "reachable_constants": 50995,
+    "root": "ZiminF38.lower_bound",
+    "rows": 52096,
+    "rows_sha256": "373b142b3583ea34cd01f274a8f054effff76ab66228274943d4a9e122c5607d",
+    "statement": "exists w : List (Fin 8), w.length = 27595656 and Free 3 w",
+    "verdict": "PASS"
+  },
+  "roots": [
+    "ZiminF38.lower_bound",
+    "ZiminF38.lower_bound_morphic",
+    "ZiminF38.free_prefix",
+    "ZiminF38.upper_bound",
+    "ZiminF38.free_length_iff",
+    "ZiminF38.longest_free",
+    "ZiminF38.unavoidableAt_iff_morphic",
+    "ZiminF38.L7.unavoidable",
+    "ZiminF38.unavoidableAt_iff",
+    "ZiminF38.morphicUnavoidableAt_iff",
+    "ZiminF38.explicitAt_iff",
+    "ZiminF38.f_3_8",
+    "ZiminF38.f_3_8_morphic",
+    "ZiminF38.f_3_8_explicit"
+  ],
+  "route_check": {
+    "cut": 7736,
+    "extra_weight": 303336,
+    "insertions": 757,
+    "layout_sha256": "1b87d56d3088a3b82d9f10660d467812c4527afaabe4f84c9455a81a7f9d37dc",
+    "loop_sizes": {
+      "112": 1,
+      "1344": 1,
+      "384": 35,
+      "8": 720
+    },
+    "overlaps": [
+      [
+        13,
+        1522,
+        43
+      ],
+      [
+        247,
+        1975,
+        23
+      ]
+    ],
+    "pages": 3151,
+    "primary_weight": 27292160,
+    "root": "ZiminF38.lower_bound",
+    "rows": 52096,
+    "rows_sha256": "373b142b3583ea34cd01f274a8f054effff76ab66228274943d4a9e122c5607d",
+    "seats": 752,
+    "terminal": 6,
+    "verdict": "PASS",
+    "weight": 27595496
+  },
+  "streams": {
+    "checked": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "by_kind": {
+        "axiom": 3,
+        "def": 18730,
+        "inductive": 877,
+        "opaque": 1,
+        "quot": 4,
+        "thm": 35855
+      },
+      "declarations": 55470,
+      "expressions": 1319092,
+      "roots": {
+        "ZiminF38.L7.unavoidable": {
+          "type": 1316180,
+          "value": 1316198
+        },
+        "ZiminF38.explicitAt_iff": {
+          "type": 1318939,
+          "value": 1318978
+        },
+        "ZiminF38.f_3_8": {
+          "type": 1319005,
+          "value": 1319033
+        },
+        "ZiminF38.f_3_8_explicit": {
+          "type": 1319066,
+          "value": 1319091
+        },
+        "ZiminF38.f_3_8_morphic": {
+          "type": 1319037,
+          "value": 1319062
+        },
+        "ZiminF38.free_length_iff": {
+          "type": 1315781,
+          "value": 1315876
+        },
+        "ZiminF38.free_prefix": {
+          "type": 811524,
+          "value": 811667
+        },
+        "ZiminF38.longest_free": {
+          "type": 1315918,
+          "value": 1315944
+        },
+        "ZiminF38.lower_bound": {
+          "type": 281495,
+          "value": 808706
+        },
+        "ZiminF38.lower_bound_morphic": {
+          "type": 811312,
+          "value": 811370
+        },
+        "ZiminF38.morphicUnavoidableAt_iff": {
+          "type": 1316537,
+          "value": 1316550
+        },
+        "ZiminF38.unavoidableAt_iff": {
+          "type": 1316477,
+          "value": 1316534
+        },
+        "ZiminF38.unavoidableAt_iff_morphic": {
+          "type": 1315961,
+          "value": 1316048
+        },
+        "ZiminF38.upper_bound": {
+          "type": 1315740,
+          "value": 1315773
+        }
+      },
+      "sha256": "ce59dde54c516790ccdecc8fe8598dd5dd301eabc7074fcd7094384e03c85033",
+      "verdict": "PASS"
+    },
+    "raw": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "by_kind": {
+        "axiom": 3,
+        "def": 18730,
+        "inductive": 877,
+        "opaque": 1,
+        "quot": 4,
+        "thm": 35855
+      },
+      "declarations": 55470,
+      "expressions": 1318694,
+      "roots": {
+        "ZiminF38.L7.unavoidable": {
+          "type": 1315782,
+          "value": 1315800
+        },
+        "ZiminF38.explicitAt_iff": {
+          "type": 1318541,
+          "value": 1318580
+        },
+        "ZiminF38.f_3_8": {
+          "type": 1318607,
+          "value": 1318635
+        },
+        "ZiminF38.f_3_8_explicit": {
+          "type": 1318668,
+          "value": 1318693
+        },
+        "ZiminF38.f_3_8_morphic": {
+          "type": 1318639,
+          "value": 1318664
+        },
+        "ZiminF38.free_length_iff": {
+          "type": 1315383,
+          "value": 1315478
+        },
+        "ZiminF38.free_prefix": {
+          "type": 811247,
+          "value": 811390
+        },
+        "ZiminF38.longest_free": {
+          "type": 1315520,
+          "value": 1315546
+        },
+        "ZiminF38.lower_bound": {
+          "type": 281217,
+          "value": 808429
+        },
+        "ZiminF38.lower_bound_morphic": {
+          "type": 811035,
+          "value": 811093
+        },
+        "ZiminF38.morphicUnavoidableAt_iff": {
+          "type": 1316139,
+          "value": 1316152
+        },
+        "ZiminF38.unavoidableAt_iff": {
+          "type": 1316079,
+          "value": 1316136
+        },
+        "ZiminF38.unavoidableAt_iff_morphic": {
+          "type": 1315563,
+          "value": 1315650
+        },
+        "ZiminF38.upper_bound": {
+          "type": 1315342,
+          "value": 1315375
+        }
+      },
+      "sha256": "054ddfccd3061442ee08842b99d2d17f212fe9ca03c153de13741e522922cee2",
+      "verdict": "PASS"
+    }
+  }
+}

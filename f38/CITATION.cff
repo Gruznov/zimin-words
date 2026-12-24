@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+title: "A Lean proof of the eight-letter Zimin threshold f(3,8) = 27595657"
+authors:
+  - family-names: Gruznov
+    given-names: Mikhail
+version: "1.0"
+message: "Cite this proof package by author, title and version."
+url: "https://github.com/Gruznov/zimin-words/releases/tag/f38-v1.0"
+repository-code: "https://github.com/Gruznov/zimin-words"
+abstract: "A Lean 4 proof that 27595657 is the least length at which every word over a fixed eight-letter alphabet contains a nonerasing image of the third Zimin pattern as a contiguous factor. Includes a compressed lower-bound certificate, the universal upper bound, a separately checked example of length 27595656 and verification programs."
+keywords:
+  - combinatorics on words
+  - Zimin patterns
+  - pattern avoidance
+  - computer-assisted proof
+  - Lean 4

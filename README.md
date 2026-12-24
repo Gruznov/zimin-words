@@ -23,6 +23,7 @@ For positive integers $n$ and $q$, we write $f(n,q)$ for the least integer $N$ s
 | $f(3,5)=10631$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/lean/ZiminF35/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f35-v1.0/f35/verification/README.md) | — | [f35-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f35-v1.0) |
 | $f(3,6)=125275$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/lean/ZiminF36/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f36-v1.0/f36/verification/README.md) | — | [f36-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f36-v1.0) |
 | $f(3,7)=1735693$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/lean/ZiminF37/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/verification/README.md) | — | [f37-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f37-v1.0) |
+| $f(3,8)=27595657$ | [Lean 4](https://github.com/Gruznov/zimin-words/blob/f38-v1.0/f38/lean/ZiminF38/Exact.lean) · [independent kernel check](https://github.com/Gruznov/zimin-words/blob/f38-v1.0/f38/verification/RESULTS.md) | [Verification instructions](https://github.com/Gruznov/zimin-words/blob/f38-v1.0/f38/verification/README.md) | — | [f38-v1.0](https://github.com/Gruznov/zimin-words/releases/tag/f38-v1.0) |
 
 The formal proofs of the exact thresholds for the third Zimin pattern are released independently of the preparation and publication of the corresponding research papers.
 
@@ -75,6 +76,14 @@ On a fixed seven-letter alphabet, every word of length at least 1735693 contains
 The proof pairs an avoiding word with its reverse. A 26-letter example shows why the rank-five estimate needs different allowances for different patterns of run lengths. A table of 32 values bounds the combined rank-five contribution by 1068480, giving $2|w| \le 3471384$. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/lean/ZiminF37/Exact.lean)
 
 The proof package includes verification programs for the witness, the upper bound, fresh Lean replay and two checks with the independent Rust kernel nanoda. [Release](https://github.com/Gruznov/zimin-words/releases/tag/f37-v1.0) · [Verification report](https://github.com/Gruznov/zimin-words/blob/f37-v1.0/f37/verification/RESULTS.md)
+
+## The exact eight-letter threshold for the third Zimin pattern
+
+On a fixed eight-letter alphabet, every word of length at least 27595657 contains a contiguous factor $ABACABA$ for some nonempty words $A,B,C$. The [example of length 27595656](https://github.com/Gruznov/zimin-words/blob/f38-v1.0/f38/witness.txt) and all its prefixes avoid the pattern.
+
+The lower bound uses 56 permutations of the alphabet to expand a compressed certificate. The upper bound groups returns into chains and uses a table of 64 premiums to obtain $3|w| \le 82786968$ for every avoiding word $w$. [Proof guide](https://github.com/Gruznov/zimin-words/blob/f38-v1.0/f38/PROOF.md) · [Lean theorems](https://github.com/Gruznov/zimin-words/blob/f38-v1.0/f38/lean/ZiminF38/Exact.lean)
+
+Lean proves the existence of a longest avoiding word. A separate program checks the supplied example directly. [Release](https://github.com/Gruznov/zimin-words/releases/tag/f38-v1.0) · [Verification report](https://github.com/Gruznov/zimin-words/blob/f38-v1.0/f38/verification/RESULTS.md)
 
 ## Citation and licences
 
